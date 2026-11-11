@@ -1,0 +1,80 @@
+seat_code,seat_name,ballot_no,candidate,party,side,won_this_seat_2021
+N01,Kuala Linggi,1,Mukhlis Mubin,AMANAH,PH,
+N01,Kuala Linggi,2,Dr Farhana Hamzah,BERSAMA,Bersama,
+N01,Kuala Linggi,3,Datuk Rosli @ Tok Li,UMNO,BN,Yes
+N02,Tanjung Bidara,1,Yunazri Mustamiri,PKR,PH,
+N02,Tanjung Bidara,2,Ab Rauf Bin Yusoh,UMNO,BN,Yes
+N03,Ayer Limau,1,Mejar (B) Haji Mohd Jaini,PKR,PH,
+N03,Ayer Limau,2,Datuk Hj Hameed,UMNO,BN,Yes
+N04,Lendu,1,Abdul Hakim Abdul Wahid,UMNO,BN,
+N04,Lendu,2,Nazri Bin Ramli,BERSATU,Bersatu,
+N05,Taboh Naning,1,Ajue Sahat,AMANAH,PH,
+N05,Taboh Naning,2,Acik Zul,UMNO,BN,
+N06,Rembia,1,Ustaz Aman Akil,BERSAMA,Bersama,
+N06,Rembia,2,Azril Aziz,UMNO,BN,
+N06,Rembia,3,Khuzaire Kamal,PKR,PH,
+N07,Gadek,1,Jegan K,DAP,PH,
+N07,Gadek,2,Laveen Bala,BERSAMA,Bersama,
+N07,Gadek,3,Laila Norinda Maon,PUTRA,Putra,
+N07,Gadek,4,Nadarajah Sellappa,MIC,BN,
+N08,Machap Jaya,1,Ngwe Hee Sem (Ah Sem),MCA,BN,Yes
+N08,Machap Jaya,2,Ginie Lim,PKR,PH,
+N08,Machap Jaya,3,Prasanth Kumar Brakasam,BERSAMA,Bersama,
+N09,Durian Tunggal,1,Cikgu Mustafa Musa,UMNO,BN,
+N09,Durian Tunggal,2,Ashraf Minghat,AMANAH,PH,
+N10,Asahan,1,Fairul Nizam (Along),UMNO,BN,Yes
+N10,Asahan,2,Denesh,PKR,PH,
+N11,Sungai Udang,1,Mejar (B) Abdullah bin Mahadi,BERSATU,Bersatu,
+N11,Sungai Udang,2,Ridzuan Rahman,BERSAMA,Bersama,
+N11,Sungai Udang,3,Datuk Rais bin Yasin,UMNO,BN,No (won Paya Rumput in 2021)
+N12,Pantai Kundor,1,Dr. Asmah Samat,BERSATU,Bersatu,
+N12,Pantai Kundor,2,Tuminah Kadi,UMNO,BN,Yes
+N13,Paya Rumput,1,Haji Rafie Ahmad,PAS,PN,
+N13,Paya Rumput,2,Abdul Rashid @ Rashid Karimi,BERSAMA,Bersama,
+N13,Paya Rumput,3,Datuk Azman Abidin,PKR,PH,
+N14,Kelebang,1,Farzana Hayani / Nana,PKR,PH,
+N14,Kelebang,2,Dato' Sri Mohamad Ali,BERSATU,Bersatu,
+N14,Kelebang,3,Young Jie Yu,BERSAMA,Bersama,
+N14,Kelebang,4,Datuk Wira Lim Ban Hong,MCA,BN,Yes
+N15,Pengkalan Batu,1,Siti Aisyah Mahmood,UMNO,BN,
+N15,Pengkalan Batu,2,Goh Han @ Goh Han Koon,BERSAMA,Bersama,
+N15,Pengkalan Batu,3,Jason Tze-Xi Nathan,DAP,PH,
+N15,Pengkalan Batu,4,Datuk Norhizam bin Hassan Baktee,BERSATU,Bersatu,
+N16,Ayer Keroh,1,Muhaimin Lau / Alan Lau,BERSAMA,Bersama,
+N16,Ayer Keroh,2,Kerk Chee Yee,DAP,PH,Yes
+N16,Ayer Keroh,3,Michael Gan,GERAKAN,PN,
+N16,Ayer Keroh,4,Mohd Hamnaim bin Mohamad,BERSATU,Bersatu,
+N17,Bukit Katil,1,Adly Zahari,AMANAH,PH,Yes
+N17,Bukit Katil,2,Ridzuan Sarif,PAS,PN,
+N17,Bukit Katil,3,Abu Bakar bin Hj Sabudin,IND,Independent,
+N17,Bukit Katil,4,Dr Aliza binti Che Amran,BERSAMA,Bersama,
+N18,Ayer Molek,1,Mohd Ridhwan Mohd Ali,UMNO,BN,
+N18,Ayer Molek,2,Hakimin Mokhtar,PKR,PH,
+N19,Kesidang,1,Dr Bryan Kek,BERSAMA,Bersama,
+N19,Kesidang,2,Allex Seah Shoo Chin,DAP,PH,Yes
+N19,Kesidang,3,Albert Kok,WAWASAN,PN,
+N20,Kota Laksamana,1,Low Chee Leong,DAP,PH,Yes
+N20,Kota Laksamana,2,Melvin Chua,MCA,BN,
+N20,Kota Laksamana,3,Ethan Lim Zhi Hao,BERSAMA,Bersama,
+N21,Duyong,1,Poo Long Suan,DAP,PH,
+N21,Duyong,2,Mohd Noor Helmy,UMNO,BN,Yes
+N22,Bandar Hilir,1,Jasmine Lok,MCA,BN,
+N22,Bandar Hilir,2,Leng Chau Yen,DAP,PH,Yes
+N22,Bandar Hilir,3,Ir. Dr. Rashidi Jalil,BERSAMA,Bersama,
+N23,Telok Mas,1,Kapten (B) Mohamad Bin Jaafar,AMANAH,PH,
+N23,Telok Mas,2,Abdul Razak bin Abdul Rahman (Tok Ajak),UMNO,BN,Yes
+N23,Telok Mas,3,Hazwan Mustafa,BERSAMA,Bersama,
+N24,Bemban,1,Muhammad Rabaie,BERSATU,Bersatu,
+N24,Bemban,2,Dr Solehin Saleh,BERSAMA,Bersama,
+N24,Bemban,3,Dr Yadzil,WAWASAN,PN,Yes
+N24,Bemban,4,Abd Halim Said,IND,Independent,
+N25,Rim,1,Esma Eazreen,PKR,PH,
+N25,Rim,2,Dira Abu Zahar,UMNO,BN,Yes
+N26,Serkam,1,Datuk Azman Abdullah,UMNO,BN,
+N26,Serkam,2,Along Faiq,PKR,PH,
+N26,Serkam,3,Muhamad Saffie,BERSAMA,Bersama,
+N27,Merlimau,1,Dr Akmal Saleh,UMNO,BN,Yes
+N27,Merlimau,2,Ayu Hamzah,AMANAH,PH,
+N28,Sungai Rambai,1,Jezlee Pit,UMNO,BN,
+N28,Sungai Rambai,2,Aminuddin,AMANAH,PH,
+N28,Sungai Rambai,3,Norrizan Bin Jantan,IND,Independent,

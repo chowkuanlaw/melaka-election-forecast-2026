@@ -1,5 +1,5 @@
 """
-Melaka state election (14 Nov 2026): seat forecast, version 3.
+Melaka state election (14 Nov 2026): seat forecast, version 4.
 
 Method: a Monte Carlo model of how Malay, Chinese and Indian voters split, applied to each seat's
 estimated make-up, the actual 2026 line-up, and that seat's over- or under-performance in 2021.
@@ -34,12 +34,15 @@ BASE = dict(
     third_M=0.02, third_C=0.04, third_I=0.04,
     # Bersatu: own Malay vote; share of PH voters who follow it where PH stands aside
     ber_own=0.05, ber_own_sd=0.025, tau_M=0.75, tau_N=0.60, tau_sd=0.12,
-    ber_incumbent=0.03,   # Sungai Udang and Bemban
+    # Incumbent in a seat where the 2021 carry-over is not applied (PH stands aside). Version 3 wrongly gave this
+    # to Bersatu in Sungai Udang and Bemban. The candidate list shows Bemban's 2021 winner is now PN's candidate,
+    # and Sungai Udang's 2021 winner is not standing.
+    incumbent_shift=0.03,
     # Seat-level error, in vote share moved between bloc and opposition.
     # The 2023 state elections left 5-9 points unexplained by ethnicity alone. The 2021 Melaka backtest measured 6-8.
     rho=0.5, seat_sd=0.07, parl_sd=0.02,
 )
-BERSATU_INCUMBENTS = {"N11", "N24"}
+BLOC_INCUMBENT_NO_CARRY = {"N24"}   # positive shift = towards BN-PN
 
 
 def beta(rng, mean, sd, n):
@@ -98,7 +101,7 @@ def simulate(df, n=40_000, seed=7, **over):
     parl_ids = df.parlimen.astype("category").cat.codes.values
     parl = rng.normal(0, p["parl_sd"], (n, parl_ids.max() + 1))[:, parl_ids]
     carry = np.where(no_ph[0], 0, df.res21.values) * p["rho"]
-    inc = df.code.isin(BERSATU_INCUMBENTS).values * p["ber_incumbent"]
+    inc = -(df.code.isin(BLOC_INCUMBENT_NO_CARRY).values * p["incumbent_shift"])
     delta = (carry + inc + parl + rng.normal(0, p["seat_sd"], (n, k))) * total
     bloc = np.clip(bloc - delta, 0, None)
     opp = np.clip(opp + delta, 0, None)

@@ -1,0 +1,29 @@
+seat,bloc_party,opp_party,ph_inc,rival_inc,ml_v4_margin,ml_v4_p_ph_side,ml_v3_margin,ml_v3_p_ph_side,incumbency_effect
+N20 Kota Laksamana,BN-nonMalay,PH,1,0,0.505,0.996,0.44,0.989,0.032
+N22 Bandar Hilir,BN-nonMalay,PH,1,0,0.482,0.994,0.429,0.987,0.032
+N19 Kesidang,PN,PH,1,0,0.169,0.811,0.092,0.684,0.034
+N16 Ayer Keroh,PN,PH,1,0,0.06,0.624,-0.011,0.476,0.037
+N17 Bukit Katil,PN,PH,1,0,-0.177,0.177,-0.231,0.112,0.04
+N13 Paya Rumput,PN,PH,0,0,-0.193,0.158,-0.209,0.137,0.0
+N09 Durian Tunggal,BN,PH,0,0,-0.231,0.112,-0.257,0.088,0.0
+N15 Pengkalan Batu,BN,PH,0,0,-0.251,0.095,-0.269,0.08,-0.0
+N07 Gadek,BN-nonMalay,PH,0,0,-0.265,0.083,-0.278,0.072,0.0
+N08 Machap Jaya,BN-nonMalay,PH,0,1,-0.278,0.072,-0.279,0.071,-0.023
+N21 Duyong,BN,PH,0,1,-0.279,0.072,-0.273,0.076,-0.023
+N14 Kelebang,BN-nonMalay,PH,0,1,-0.34,0.038,-0.33,0.042,-0.023
+N06 Rembia,BN,PH,0,0,-0.359,0.03,-0.385,0.021,0.0
+N24 Bemban,PN,Bersatu,0,1,-0.38,0.024,-0.383,0.023,-0.023
+N23 Telok Mas,BN,PH,0,1,-0.398,0.019,-0.387,0.021,-0.023
+N10 Asahan,BN,PH,0,1,-0.422,0.013,-0.432,0.012,-0.023
+N25 Rim,BN,PH,0,1,-0.426,0.013,-0.428,0.012,-0.023
+N27 Merlimau,BN,PH,0,1,-0.43,0.012,-0.437,0.01,-0.023
+N05 Taboh Naning,BN,PH,0,0,-0.526,0.003,-0.554,0.002,0.0
+N28 Sungai Rambai,BN,PH,0,0,-0.561,0.002,-0.576,0.001,0.0
+N26 Serkam,BN,PH,0,0,-0.568,0.002,-0.592,0.001,0.0
+N18 Ayer Molek,BN,PH,0,0,-0.576,0.001,-0.604,0.001,0.0
+N02 Tanjung Bidara,BN,PH,0,1,-0.579,0.001,-0.584,0.001,-0.022
+N12 Pantai Kundor,BN,Bersatu,0,1,-0.586,0.001,-0.591,0.001,-0.023
+N01 Kuala Linggi,BN,PH,0,1,-0.612,0.001,-0.606,0.001,-0.023
+N11 Sungai Udang,BN,Bersatu,0,0,-0.618,0.001,-0.631,0.0,0.0
+N03 Ayer Limau,BN,PH,0,1,-0.622,0.001,-0.628,0.001,-0.022
+N04 Lendu,BN,Bersatu,0,0,-0.633,0.001,-0.66,0.0,0.0

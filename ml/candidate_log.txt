@@ -1,0 +1,8 @@
+Previous winner found re-contesting, share of seats: {13: 0.6, 14: 0.64, 15: 0.61} | seats with 2+ matches (should be ~0): 0
+Seat names unmatched to previous election: {}
+          ph_inc  rival_inc
+election                   
+GE13        0.27       0.33
+GE14        0.21       0.43
+GE15        0.27       0.33
+Melaka 2026: PH-side incumbents 5, rival incumbents 12 (Taboh Naning unconfirmed, set to 0)

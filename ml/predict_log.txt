@@ -41,7 +41,7 @@ N15 Pengkalan Batu          BN        PH       4     -0.269         0.080      -
          N07 Gadek BN-nonMalay        PH       4     -0.278         0.072      -0.356          0.020 -0.302 -0.291 -0.241
    N08 Machap Jaya BN-nonMalay        PH       3     -0.279         0.071      -0.265          0.055 -0.265 -0.299 -0.273
       N14 Kelebang BN-nonMalay        PH       4     -0.330         0.042      -0.382          0.014 -0.357 -0.327 -0.306
-        N24 Bemban          PN   Bersatu       4     -0.383         0.023      -0.289          0.052 -0.166 -0.346 -0.337
+        N24 Bemban          PN   Bersatu       4     -0.383         0.023      -0.409          0.011 -0.166 -0.346 -0.337
         N06 Rembia          BN        PH       3     -0.385         0.021      -0.374          0.015 -0.431 -0.336 -0.387
      N23 Telok Mas          BN        PH       3     -0.387         0.021      -0.460          0.004 -0.438 -0.355 -0.367
            N25 Rim          BN        PH       2     -0.428         0.012      -0.460          0.004 -0.504 -0.375 -0.406
@@ -55,7 +55,7 @@ N02 Tanjung Bidara          BN        PH       2     -0.584         0.001      -
     N18 Ayer Molek          BN        PH       2     -0.604         0.001      -0.610          0.001 -0.672 -0.557 -0.585
   N01 Kuala Linggi          BN        PH       3     -0.606         0.001      -0.567          0.001 -0.682 -0.569 -0.568
     N03 Ayer Limau          BN        PH       2     -0.628         0.001      -0.722          0.000 -0.714 -0.581 -0.589
-  N11 Sungai Udang          BN   Bersatu       3     -0.631         0.000      -0.522          0.002 -0.607 -0.461 -0.525
+  N11 Sungai Udang          BN   Bersatu       3     -0.631         0.000      -0.582          0.001 -0.607 -0.461 -0.525
          N04 Lendu          BN   Bersatu       2     -0.660         0.000      -0.613          0.001 -0.609 -0.531 -0.540
 
-ML v simulation: margin r 0.98, same pick 27/28, mean margin ML -34.5 sim -34.7
+ML v simulation: margin r 0.98, same pick 27/28, mean margin ML -34.5 sim -35.4

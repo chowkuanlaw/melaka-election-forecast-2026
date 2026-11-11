@@ -1,0 +1,57 @@
+Rows with candidate features: {'GE13': 165, 'GE14': 164, 'GE15': 165}
+
+Test 1: held-out general elections (margin points; geo = after removing the statewide bias)
+  GE13 base-model miss by group (actual minus predicted): {'Open seat': '+2.1 (n=66)', 'PH-side incumbent': '+5.4 (n=44)', 'Rival incumbent': '-6.8 (n=55)'}
+  GE14 base-model miss by group (actual minus predicted): {'Open seat': '-0.9 (n=58)', 'PH-side incumbent': '+8.5 (n=35)', 'Rival incumbent': '-3.4 (n=71)'}
+  GE15 base-model miss by group (actual minus predicted): {'Open seat': '+1.2 (n=65)', 'PH-side incumbent': '+6.3 (n=45)', 'Rival incumbent': '-6.6 (n=55)'}
+fold  cand   bias  geo_mae    r  correct  geo_correct   n
+GE13 False  -5.80     9.63 0.91      138          141 165
+GE13  True  -3.86     9.23 0.90      140          142 165
+GE14 False -15.07    10.00 0.93      124          148 164
+GE14  True -14.46     9.46 0.94      128          150 164
+GE15 False   3.04    12.01 0.94      146          148 165
+GE15  True   5.29    11.08 0.94      149          144 165
+
+Test 2: state folds (candidate features absent in these elections)
+  NS 2026      without candidates: correct 33/36, geo 33/36, bias -4.7, geo MAE 14.1, r 0.90
+  NS 2026      with candidates: correct 33/36, geo 33/36, bias -4.9, geo MAE 14.2, r 0.90
+  Johor 2026   without candidates: correct 47/56, geo 53/56, bias +21.3, geo MAE 10.0, r 0.91
+  Johor 2026   with candidates: correct 47/56, geo 53/56, bias +20.9, geo MAE 10.0, r 0.91
+  Melaka 2021  without candidates: correct 21/28, geo 27/28, bias +8.3, geo MAE 9.3, r 0.96
+  Melaka 2021  with candidates: correct 24/28, geo 27/28, bias +3.2, geo MAE 11.7, r 0.95
+Measured uncertainty: statewide 12.5, seat 14.4 margin pts
+
+ML v4 forecast: BN-PN 24 [20-26], PH side 4 [2-8], P(BN-PN >=15) 99.8%, P(>=19) 97.7%
+  If Taboh Naning's BN candidate is the incumbent: BN-PN 24, P(>=19) 97.5%, Taboh Naning margin -52.6 -> -54.9
+  Average incumbency effect on PH margin in the model: PH incumbent seats +3.5, rival incumbent seats -2.3
+              seat  bloc_party opp_party  ph_inc  rival_inc  ml_v4_margin  ml_v4_p_ph_side  ml_v3_margin  ml_v3_p_ph_side  incumbency_effect
+N20 Kota Laksamana BN-nonMalay        PH       1          0         0.505            0.996         0.440            0.989              0.032
+  N22 Bandar Hilir BN-nonMalay        PH       1          0         0.482            0.994         0.429            0.987              0.032
+      N19 Kesidang          PN        PH       1          0         0.169            0.811         0.092            0.684              0.034
+    N16 Ayer Keroh          PN        PH       1          0         0.060            0.624        -0.011            0.476              0.037
+   N17 Bukit Katil          PN        PH       1          0        -0.177            0.177        -0.231            0.112              0.040
+   N13 Paya Rumput          PN        PH       0          0        -0.193            0.158        -0.209            0.137              0.000
+N09 Durian Tunggal          BN        PH       0          0        -0.231            0.112        -0.257            0.088              0.000
+N15 Pengkalan Batu          BN        PH       0          0        -0.251            0.095        -0.269            0.080             -0.000
+         N07 Gadek BN-nonMalay        PH       0          0        -0.265            0.083        -0.278            0.072              0.000
+   N08 Machap Jaya BN-nonMalay        PH       0          1        -0.278            0.072        -0.279            0.071             -0.023
+        N21 Duyong          BN        PH       0          1        -0.279            0.072        -0.273            0.076             -0.023
+      N14 Kelebang BN-nonMalay        PH       0          1        -0.340            0.038        -0.330            0.042             -0.023
+        N06 Rembia          BN        PH       0          0        -0.359            0.030        -0.385            0.021              0.000
+        N24 Bemban          PN   Bersatu       0          1        -0.380            0.024        -0.383            0.023             -0.023
+     N23 Telok Mas          BN        PH       0          1        -0.398            0.019        -0.387            0.021             -0.023
+        N10 Asahan          BN        PH       0          1        -0.422            0.013        -0.432            0.012             -0.023
+           N25 Rim          BN        PH       0          1        -0.426            0.013        -0.428            0.012             -0.023
+      N27 Merlimau          BN        PH       0          1        -0.430            0.012        -0.437            0.010             -0.023
+  N05 Taboh Naning          BN        PH       0          0        -0.526            0.003        -0.554            0.002              0.000
+ N28 Sungai Rambai          BN        PH       0          0        -0.561            0.002        -0.576            0.001              0.000
+        N26 Serkam          BN        PH       0          0        -0.568            0.002        -0.592            0.001              0.000
+    N18 Ayer Molek          BN        PH       0          0        -0.576            0.001        -0.604            0.001              0.000
+N02 Tanjung Bidara          BN        PH       0          1        -0.579            0.001        -0.584            0.001             -0.022
+ N12 Pantai Kundor          BN   Bersatu       0          1        -0.586            0.001        -0.591            0.001             -0.023
+  N01 Kuala Linggi          BN        PH       0          1        -0.612            0.001        -0.606            0.001             -0.023
+  N11 Sungai Udang          BN   Bersatu       0          0        -0.618            0.001        -0.631            0.000              0.000
+    N03 Ayer Limau          BN        PH       0          1        -0.622            0.001        -0.628            0.001             -0.022
+         N04 Lendu          BN   Bersatu       0          0        -0.633            0.001        -0.660            0.000              0.000
+
+Same pick as v3 in 27/28 seats; expected PH-side seats 4.36 (v3 3.92)
