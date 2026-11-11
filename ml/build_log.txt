@@ -1,0 +1,27 @@
+NS 2026: top-two gap matches ElectionData.MY majority in 36/36 seats []
+Johor 2026: top-two gap matches ElectionData.MY majority in 56/56 seats []
+NS 2026: valid votes v ballots, implied rejected 1.22% (min 0.73%, max 2.38%)
+Johor 2026: valid votes v ballots, implied rejected 1.24% (min 0.81%, max 1.76%)
+Johor party totals: {'BN': 1118559, 'PH': 611983, 'PN': 102090, 'Ind': 1876, 'Muda': 10236, 'Bersama': 28816, 'POAM': 394, 'PSM': 964} | published BN 1,118,559 PH 611,983 PN 102,090
+NS shares: {'BN': 35.6, 'PH': 40.2, 'Bersatu': 2.6, 'PN': 20.4, 'POAM': 0.0, 'Berjasa': 0.9, 'Ind': 0.2, 'PSM': 0.1} | published PH 39.7, Bersatu 2.7
+NS seats: {'BN': 18, 'PH': 11, 'PN': 7} | Johor: {'BN': 48, 'PH': 8}
+
+Unmatched feature rows by election: {}
+                                    seats  ph_share  ph_wins
+election             regime                                 
+GE12                 pr_v_bn          163     0.504       80
+GE13                 pr_v_bn          165     0.533       80
+GE14                 three_way_pas    164     0.486       97
+GE15                 three_way        165     0.394       71
+Johor 2026           bn_dominant       56     0.326        8
+Kedah 2023           ph_bn_pact        36     0.301        3
+Kelantan 2023        ph_bn_pact        45     0.305        2
+Melaka 2021          three_way         28     0.358        5
+NS 2026              bn_pn_pact        36     0.402       11
+Negeri Sembilan 2023 ph_bn_pact        36     0.609       31
+Pulau Pinang 2023    ph_bn_pact        40     0.665       29
+Selangor 2023        ph_bn_pact        56     0.605       34
+Terengganu 2023      ph_bn_pact        32     0.315        0
+Total rows 1022 | null features 0
+{}
+Melaka 2026 rows 28 candidates 79

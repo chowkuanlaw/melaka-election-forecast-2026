@@ -1,0 +1,61 @@
+Census to voter conversion: logit(Chinese voters) = 0.625 + 1.045 logit(census Chinese); Indian x 1.13
+seat  reported_malay  old_method  new_method_loo
+ N02          0.9250       0.895           0.876
+ N10          0.6400       0.741           0.715
+ N12          0.8100       0.870           0.840
+ N14          0.6690       0.731           0.667
+ N16          0.4172       0.487           0.392
+ N17          0.6350       0.652           0.569
+ N19          0.3700       0.420           0.319
+ N21          0.6000       0.709           0.654
+ N23          0.7400       0.691           0.626
+ N24          0.6100       0.661           0.608
+Mean abs error in Malay share: old 6.0 pts, new (leave-one-out) 4.7 pts
+2021 PH share ~ M,C,I: M 0.067 C 0.956 I 0.381; RMSE 0.050; R2 0.93
+side                     BN  OTH     PH     PN      M      C      I
+parlimen                                                           
+P.134 Masjid Tanah    21193  507   7445  25604  0.881  0.087  0.033
+P.135 Alor Gajah      27288  323  28178  17211  0.636  0.238  0.126
+P.136 Tangga Batu     25095  969  28557  37406  0.691  0.276  0.033
+P.137 Hang Tuah Jaya  30780  739  39418  23549  0.612  0.330  0.057
+P.138 Kota Melaka     20686  925  73995  27575  0.384  0.573  0.044
+P.139 Jasin           27571  460  21674  27893  0.769  0.139  0.092
+GE15 statewide % {'BN': 29.6, 'PH': 38.7, 'PN': 30.9, 'OTH': 0.8}
+GE15 PH fit M,C,I [0.023 0.943 1.269]
+          state  seats  rmse  abs_err_p90
+Negeri Sembilan     36 0.071        0.115
+       Selangor     56 0.054        0.089
+   Pulau Pinang     40 0.062        0.111
+          Kedah     36 0.079        0.091
+       Kelantan     45 0.070        0.119
+     Terengganu     32 0.088        0.159
+   code      M      C      I  roll22   bloc_party opp_party  third_party  res21
+0   N01  0.890  0.100  0.010   14791           BN        PH            1  0.087
+1   N02  0.925  0.061  0.014   14019           BN        PH            0 -0.059
+2   N03  0.912  0.041  0.047   15001           BN        PH            0 -0.010
+3   N04  0.824  0.137  0.039   14262           BN   Bersatu            0 -0.037
+4   N05  0.843  0.099  0.059   11101           BN        PH            0  0.012
+5   N06  0.723  0.155  0.122   21894           BN        PH            1  0.088
+6   N07  0.658  0.147  0.194   16344  BN-nonMalay        PH            1  0.062
+7   N08  0.517  0.350  0.133   15880  BN-nonMalay        PH            1 -0.071
+8   N09  0.598  0.319  0.084   19189           BN        PH            0 -0.033
+9   N10  0.653  0.235  0.112   20004           BN        PH            0 -0.044
+10  N11  0.810  0.158  0.032   28257           BN   Bersatu            1 -0.087
+11  N12  0.810  0.179  0.011   20174           BN   Bersatu            0  0.053
+12  N13  0.554  0.394  0.052   41144           PN        PH            1 -0.074
+13  N14  0.684  0.292  0.024   26423  BN-nonMalay        PH            1 -0.017
+14  N15  0.600  0.344  0.055   25559           BN        PH            1 -0.043
+15  N16  0.421  0.497  0.082   36058           PN        PH            1  0.065
+16  N17  0.652  0.305  0.044   33563           PN        PH            1  0.064
+17  N18  0.863  0.095  0.042   23313           BN        PH            0  0.032
+18  N19  0.374  0.576  0.051   52151           PN        PH            1  0.064
+19  N20  0.122  0.850  0.028   34949  BN-nonMalay        PH            1 -0.023
+20  N21  0.600  0.350  0.050   24506           BN        PH            0 -0.027
+21  N22  0.152  0.770  0.078   24421  BN-nonMalay        PH            1  0.036
+22  N23  0.740  0.246  0.014   28113           BN        PH            1 -0.014
+23  N24  0.616  0.222  0.162   24689           PN   Bersatu            1 -0.061
+24  N25  0.713  0.154  0.133   17256           BN        PH            0 -0.003
+25  N26  0.937  0.037  0.026   20440           BN        PH            1  0.023
+26  N27  0.740  0.160  0.100   18469           BN        PH            0  0.007
+27  N28  0.889  0.100  0.011   15354           BN        PH            1  0.012
+Malay-majority seats: 24 (The Edge reports 23); roll-weighted Malay share 0.623

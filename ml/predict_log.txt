@@ -1,0 +1,61 @@
+NS 2026: statewide bias -4.7 margin pts, seat error after removing it 16.9 (RMS), MAE 14.1, r 0.90, correct raw 33/36, geo 33/36, PH seats raw 10 geo 10 actual 11
+   NS misses: [('Nilai', -20, 18), ('Sri Tanjung', -25, 10), ('Repah', 11, -2)]
+Johor 2026: statewide bias +21.3 margin pts, seat error after removing it 11.8 (RMS), MAE 10.0, r 0.91, correct raw 47/56, geo 53/56, PH seats raw 17 geo 9 actual 8
+Melaka 2021: statewide bias +8.3 margin pts, seat error after removing it 11.7 (RMS), MAE 9.3, r 0.96, correct raw 21/28, geo 27/28, PH seats raw 12 geo 4 actual 5
+Measured uncertainty: statewide 13.5 margin pts, seat 13.5 margin pts
+
+Coverage check, 90% PH seat range using only the other folds' error sizes
+  NS 2026: range 4-16, actual 11 -> inside
+  Johor 2026: range 13-28, actual 8 -> OUTSIDE
+  Melaka 2021: range 3-25, actual 5 -> inside
+
+Feature importance, added seat error when shuffled, 2026 folds (margin pts)
+M                8.91
+C                2.50
+log_density      1.05
+hh_size          0.21
+n_cand           0.10
+pop_per_voter    0.08
+roll_growth      0.04
+log_roll         0.03
+
+Simulation v3 on NS 2026 (group inputs tuned on this election): bias +1.5, seat MAE 13.8, r 0.91, correct 32/36, PH seats 11
+ML ensemble on NS 2026 (never saw it): bias -4.7, seat MAE 14.1, r 0.90, correct 33/36, PH seats 10
+
+Melaka rows outside the training range by feature: {}
+Average predicted margin -34.5; PH-side ahead in 3 seats
+ML forecast: BN-PN 25 [20-26], PH side 3 [2-8], P(BN-PN >=15) 99.7%, P(>=19) 97.6%
+Distribution of BN-PN seats: {19: '1.4%', 20: '2.2%', 21: '3.7%', 22: '6.2%', 23: '11.1%', 24: '22.0%', 25: '28.4%', 26: '21.1%', 27: '1.5%'}
+  Statewide error halved: BN-PN 25 [22-26], P>=15 100.0%, P>=19 100.0%
+  Seat error only, no statewide error: BN-PN 25 [23-26], P>=15 100.0%, P>=19 100.0%
+              seat  bloc_party opp_party  n_cand  ml_margin  ml_p_ph_side  sim_margin  sim_p_ph_side  ridge     rf    gbm
+N20 Kota Laksamana BN-nonMalay        PH       3      0.440         0.989       0.474          0.998  0.276  0.560  0.485
+  N22 Bandar Hilir BN-nonMalay        PH       3      0.429         0.987       0.452          0.997  0.241  0.542  0.506
+      N19 Kesidang          PN        PH       3      0.092         0.684       0.245          0.943  0.133  0.075  0.069
+    N16 Ayer Keroh          PN        PH       4     -0.011         0.476       0.166          0.852  0.123 -0.072 -0.085
+   N13 Paya Rumput          PN        PH       3     -0.209         0.137      -0.189          0.128 -0.090 -0.270 -0.269
+   N17 Bukit Katil          PN        PH       4     -0.231         0.112      -0.200          0.118 -0.154 -0.263 -0.276
+N09 Durian Tunggal          BN        PH       2     -0.257         0.088      -0.299          0.036 -0.268 -0.268 -0.235
+N15 Pengkalan Batu          BN        PH       4     -0.269         0.080      -0.283          0.045 -0.263 -0.267 -0.276
+        N21 Duyong          BN        PH       2     -0.273         0.076      -0.282          0.046 -0.281 -0.283 -0.256
+         N07 Gadek BN-nonMalay        PH       4     -0.278         0.072      -0.356          0.020 -0.302 -0.291 -0.241
+   N08 Machap Jaya BN-nonMalay        PH       3     -0.279         0.071      -0.265          0.055 -0.265 -0.299 -0.273
+      N14 Kelebang BN-nonMalay        PH       4     -0.330         0.042      -0.382          0.014 -0.357 -0.327 -0.306
+        N24 Bemban          PN   Bersatu       4     -0.383         0.023      -0.289          0.052 -0.166 -0.346 -0.337
+        N06 Rembia          BN        PH       3     -0.385         0.021      -0.374          0.015 -0.431 -0.336 -0.387
+     N23 Telok Mas          BN        PH       3     -0.387         0.021      -0.460          0.004 -0.438 -0.355 -0.367
+           N25 Rim          BN        PH       2     -0.428         0.012      -0.460          0.004 -0.504 -0.375 -0.406
+        N10 Asahan          BN        PH       2     -0.432         0.012      -0.403          0.010 -0.452 -0.428 -0.417
+      N27 Merlimau          BN        PH       2     -0.437         0.010      -0.477          0.004 -0.505 -0.376 -0.429
+  N05 Taboh Naning          BN        PH       2     -0.554         0.002      -0.606          0.000 -0.614 -0.527 -0.522
+ N28 Sungai Rambai          BN        PH       3     -0.576         0.001      -0.640          0.000 -0.663 -0.546 -0.518
+N02 Tanjung Bidara          BN        PH       2     -0.584         0.001      -0.776          0.000 -0.677 -0.556 -0.520
+ N12 Pantai Kundor          BN   Bersatu       2     -0.591         0.001      -0.593          0.001 -0.523 -0.471 -0.478
+        N26 Serkam          BN        PH       3     -0.592         0.001      -0.698          0.000 -0.690 -0.562 -0.523
+    N18 Ayer Molek          BN        PH       2     -0.604         0.001      -0.610          0.001 -0.672 -0.557 -0.585
+  N01 Kuala Linggi          BN        PH       3     -0.606         0.001      -0.567          0.001 -0.682 -0.569 -0.568
+    N03 Ayer Limau          BN        PH       2     -0.628         0.001      -0.722          0.000 -0.714 -0.581 -0.589
+  N11 Sungai Udang          BN   Bersatu       3     -0.631         0.000      -0.522          0.002 -0.607 -0.461 -0.525
+         N04 Lendu          BN   Bersatu       2     -0.660         0.000      -0.613          0.001 -0.609 -0.531 -0.540
+
+ML v simulation: margin r 0.98, same pick 27/28, mean margin ML -34.5 sim -34.7

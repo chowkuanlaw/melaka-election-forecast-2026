@@ -1,0 +1,29 @@
+seat,bloc_party,opp_party,ph21_share,malay_est,median_margin_bloc_minus_opp,p_bloc,p_opposition,battleground
+N20 Kota Laksamana,BN-nonMalay,PH,0.808,0.122,-0.474,0.002,0.998,0
+N22 Bandar Hilir,BN-nonMalay,PH,0.812,0.152,-0.452,0.003,0.997,0
+N19 Kesidang,PN,PH,0.659,0.374,-0.245,0.057,0.943,0
+N16 Ayer Keroh,PN,PH,0.6,0.421,-0.166,0.148,0.852,1
+N13 Paya Rumput,PN,PH,0.36,0.554,0.189,0.872,0.128,1
+N17 Bukit Katil,PN,PH,0.416,0.652,0.2,0.882,0.118,1
+N08 Machap Jaya,BN-nonMalay,PH,0.349,0.517,0.265,0.945,0.055,0
+N24 Bemban,PN,Bersatu,0.254,0.616,0.289,0.948,0.052,0
+N21 Duyong,BN,PH,0.367,0.6,0.282,0.954,0.046,0
+N15 Pengkalan Batu,BN,PH,0.348,0.6,0.283,0.955,0.045,0
+N09 Durian Tunggal,BN,PH,0.344,0.598,0.299,0.964,0.036,0
+N07 Gadek,BN-nonMalay,PH,0.321,0.658,0.356,0.98,0.02,0
+N06 Rembia,BN,PH,0.331,0.723,0.374,0.985,0.015,0
+N14 Kelebang,BN-nonMalay,PH,0.318,0.684,0.382,0.986,0.014,0
+N10 Asahan,BN,PH,0.267,0.653,0.403,0.99,0.01,0
+N25 Rim,BN,PH,0.243,0.713,0.46,0.996,0.004,0
+N27 Merlimau,BN,PH,0.247,0.74,0.477,0.996,0.004,0
+N23 Telok Mas,BN,PH,0.277,0.74,0.46,0.996,0.004,0
+N11 Sungai Udang,BN,Bersatu,0.131,0.81,0.522,0.998,0.002,0
+N04 Lendu,BN,Bersatu,0.164,0.824,0.613,0.999,0.001,0
+N01 Kuala Linggi,BN,PH,0.247,0.89,0.567,0.999,0.001,0
+N18 Ayer Molek,BN,PH,0.197,0.863,0.61,0.999,0.001,0
+N12 Pantai Kundor,BN,Bersatu,0.283,0.81,0.593,0.999,0.001,0
+N02 Tanjung Bidara,BN,PH,0.068,0.925,0.776,1.0,0.0,0
+N05 Taboh Naning,BN,PH,0.185,0.843,0.606,1.0,0.0,0
+N03 Ayer Limau,BN,PH,0.108,0.912,0.722,1.0,0.0,0
+N26 Serkam,BN,PH,0.132,0.937,0.698,1.0,0.0,0
+N28 Sungai Rambai,BN,PH,0.172,0.889,0.64,1.0,0.0,0

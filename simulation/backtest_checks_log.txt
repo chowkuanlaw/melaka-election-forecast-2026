@@ -1,0 +1,20 @@
+Recount from CSV: blind correct 20 | loo correct 21 | actual {'BN': 21, 'PH': 5, 'PN': 2} | blind picks {'BN': 19, 'PH': 9}
+Blind misses: [{'seat': 'N08 Machap Jaya', 'actual': 'BN', 'blind_pick': 'PH', 'blind_p_actual': 0.262}, {'seat': 'N09 Durian Tunggal', 'actual': 'BN', 'blind_pick': 'PH', 'blind_p_actual': 0.453}, {'seat': 'N11 Sungai Udang', 'actual': 'PN', 'blind_pick': 'BN', 'blind_p_actual': 0.017}, {'seat': 'N13 Paya Rumput', 'actual': 'BN', 'blind_pick': 'PH', 'blind_p_actual': 0.201}, {'seat': 'N15 Pengkalan Batu', 'actual': 'BN', 'blind_pick': 'PH', 'blind_p_actual': 0.414}, {'seat': 'N17 Bukit Katil', 'actual': 'PH', 'blind_pick': 'BN', 'blind_p_actual': 0.348}, {'seat': 'N21 Duyong', 'actual': 'BN', 'blind_pick': 'PH', 'blind_p_actual': 0.403}, {'seat': 'N24 Bemban', 'actual': 'PN', 'blind_pick': 'BN', 'blind_p_actual': 0.005}]
+Rule misses: ['N11 Sungai Udang', 'N17 Bukit Katil', 'N24 Bemban']
+Model right/rule wrong 0, rule right/model wrong 5, McNemar exact p = 0.06
+Brier: blind 0.318 | rule (hard) 0.214 | BN everywhere 0.500 | uniform 0.667
+
+Seat-level skill (blind mean share v actual)
+  BN: all 28 r=0.84 | 24 Malay-majority r=0.50, rank=0.61
+  PH: all 28 r=0.96 | 24 Malay-majority r=0.87, rank=0.89
+  PN: all 28 r=0.75 | 24 Malay-majority r=0.55, rank=0.50
+  Winning margin, 24 Malay-majority: r=0.42
+  Mean signed error PH (model minus actual), pts: under-50%-Malay seats -10.1, Malay-majority seats 4.6
+  Mean signed error BN, pts: under-50%-Malay 4.3, Malay-majority 0.1; PN: 4.7, -4.6
+
+Stress: the assumptions written with 2021's answer already known
+  As run (turnout 66%)                       BN 19 [13-23] PH 8 PN 0; correct 20/28; turnout 65%
+  Turnout 75%, gap kept                      BN 19 [13-23] PH 9 PN 0; correct 20/28; turnout 74%
+  Turnout 84% like 2018                      BN 18 [13-22] PH 9 PN 0; correct 20/28; turnout 84%
+  Turnout 66%, no Chinese gap                BN 18 [12-22] PH 10 PN 0; correct 21/28; turnout 66%
+  Seat error 7 pts, as Test B measured       BN 19 [13-23] PH 9 PN 0; correct 20/28; turnout 65%

@@ -1,0 +1,54 @@
+NS 2026: under-50%-Malay rule correct 33/36, PH seats 14 (actual 11)
+Johor 2026: under-50%-Malay rule correct 38/56, PH seats 26 (actual 8)
+
+Combined across NS 2026 and Johor 2026 (92 seats)
+                         train  w2026          model  n_train   mae  geo_mae    r  correct  geo_correct
+       A other 2026 state only    1.0 Ethnicity-only     46.0 27.92    12.08 0.92       61           85
+       A other 2026 state only    1.0       Ensemble     46.0 24.29    13.29 0.89       69           85
+       A other 2026 state only    1.0   RandomForest     46.0 25.00    13.36 0.88       64           82
+       A other 2026 state only    1.0          Ridge     46.0 28.37    13.75 0.87       66           84
+       A other 2026 state only    1.0  GradientBoost     46.0 21.56    14.62 0.85       72           85
+         B + Melaka 2021, GE15    1.0          Ridge    239.0 21.21    12.05 0.91       76           85
+         B + Melaka 2021, GE15    1.0       Ensemble    239.0 23.47    12.69 0.90       70           84
+         B + Melaka 2021, GE15    1.0 Ethnicity-only    239.0 29.01    12.97 0.89       59           82
+         B + Melaka 2021, GE15    1.0   RandomForest    239.0 24.63    13.34 0.90       68           84
+         B + Melaka 2021, GE15    1.0  GradientBoost    239.0 25.41    13.44 0.89       68           84
+         B + Melaka 2021, GE15    5.0          Ridge    239.0 24.83    12.30 0.90       70           84
+         B + Melaka 2021, GE15    5.0       Ensemble    239.0 25.46    12.53 0.91       68           85
+         B + Melaka 2021, GE15    5.0   RandomForest    239.0 26.08    12.70 0.90       66           84
+         B + Melaka 2021, GE15    5.0 Ethnicity-only    239.0 29.01    12.97 0.89       59           82
+         B + Melaka 2021, GE15    5.0  GradientBoost    239.0 26.30    13.61 0.89       66           85
+         C + GE14, 2023 states    1.0          Ridge    648.0 17.51    11.67 0.91       81           85
+         C + GE14, 2023 states    1.0       Ensemble    648.0 18.92    12.71 0.90       79           83
+         C + GE14, 2023 states    1.0 Ethnicity-only    648.0 35.31    12.73 0.89       53           84
+         C + GE14, 2023 states    1.0  GradientBoost    648.0 19.47    13.70 0.88       80           84
+         C + GE14, 2023 states    1.0   RandomForest    648.0 24.64    14.19 0.85       71           86
+         C + GE14, 2023 states    5.0          Ridge    648.0 21.14    11.51 0.91       77           86
+         C + GE14, 2023 states    5.0 Ethnicity-only    648.0 35.31    12.73 0.89       53           84
+         C + GE14, 2023 states    5.0       Ensemble    648.0 20.49    12.88 0.90       73           84
+         C + GE14, 2023 states    5.0   RandomForest    648.0 24.52    13.58 0.89       67           84
+         C + GE14, 2023 states    5.0  GradientBoost    648.0 20.05    14.64 0.87       76           83
+D + GE12, GE13 (all reachable)    1.0          Ridge    976.0 19.50    11.67 0.91       77           86
+D + GE12, GE13 (all reachable)    1.0       Ensemble    976.0 17.94    12.07 0.91       80           86
+D + GE12, GE13 (all reachable)    1.0 Ethnicity-only    976.0 33.85    12.95 0.89       54           82
+D + GE12, GE13 (all reachable)    1.0   RandomForest    976.0 21.98    13.10 0.87       76           85
+D + GE12, GE13 (all reachable)    1.0  GradientBoost    976.0 16.76    13.36 0.89       82           84
+D + GE12, GE13 (all reachable)    5.0          Ridge    976.0 23.13    11.56 0.92       69           86
+D + GE12, GE13 (all reachable)    5.0       Ensemble    976.0 19.76    12.04 0.91       77           85
+D + GE12, GE13 (all reachable)    5.0   RandomForest    976.0 22.46    12.80 0.90       71           86
+D + GE12, GE13 (all reachable)    5.0  GradientBoost    976.0 17.25    12.83 0.89       80           84
+D + GE12, GE13 (all reachable)    5.0 Ethnicity-only    976.0 33.85    12.95 0.89       54           82
+
+Melaka 2021, trained only on earlier elections (no pact-era or later data)
+  GE14 only  Ridge           MAE 14.1 geo 9.9 bias +12.1 r 0.93 correct 17/28 geo 25/28 PH seats 14 (5)
+  GE14 only  RandomForest    MAE 17.3 geo 10.1 bias +16.6 r 0.93 correct 16/28 geo 27/28 PH seats 17 (5)
+  GE14 only  GradientBoost   MAE 17.3 geo 9.8 bias +16.1 r 0.93 correct 17/28 geo 26/28 PH seats 16 (5)
+  GE14 only  Ensemble        MAE 15.9 geo 9.6 bias +14.9 r 0.94 correct 18/28 geo 25/28 PH seats 15 (5)
+  GE14 only  Ethnicity-only  MAE 14.2 geo 9.4 bias +12.7 r 0.94 correct 19/28 geo 26/28 PH seats 14 (5)
+  under-50%-Malay rule 25/28 for reference
+  GE12-GE14  Ridge           MAE 11.8 geo 10.4 bias +4.2 r 0.94 correct 20/28 geo 23/28 PH seats 11 (5)
+  GE12-GE14  RandomForest    MAE 13.7 geo 9.8 bias +9.6 r 0.96 correct 20/28 geo 27/28 PH seats 13 (5)
+  GE12-GE14  GradientBoost   MAE 13.0 geo 9.5 bias +11.8 r 0.94 correct 21/28 geo 27/28 PH seats 12 (5)
+  GE12-GE14  Ensemble        MAE 12.4 geo 9.4 bias +8.5 r 0.96 correct 21/28 geo 27/28 PH seats 12 (5)
+  GE12-GE14  Ethnicity-only  MAE 15.7 geo 12.2 bias +8.7 r 0.94 correct 21/28 geo 26/28 PH seats 12 (5)
+  under-50%-Malay rule 25/28 for reference

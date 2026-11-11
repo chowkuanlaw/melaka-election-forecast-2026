@@ -1,0 +1,68 @@
+NS 2026 replay: implied Indian support for bloc 26%; PH vote 39.7% (actual 39.7%); PH seats median 12 [10-15] (actual 11); bloc seats median 24 (actual 25)
+   N.01 Chennah: P(PH win) 21% (PH lost it)
+   N.32 Linggi: P(PH win) 76% (PH lost it)
+NS alternative: Malay PH 9.0% needed for 39.7%; PH vote 39.8%; PH seats median 12 [10-15] (actual 11)
+
+Base                                 bloc  24 [22-25]  opp   4 [ 3- 6]  P(>=15) 100.0%  P(>=19)  99.5%  bloc 62.4% opp 35.1%  turnout 70%
+Malay PH 14% (version 2 assumption)  bloc  23 [20-25]  opp   5 [ 3- 8]  P(>=15)  99.9%  P(>=19)  98.1%  bloc 58.5% opp 39.0%  turnout 70%
+PH Malay 20% (Adly: 'a few seats')   bloc  22 [18-24]  opp   6 [ 4-10]  P(>=15)  99.8%  P(>=19)  94.5%  bloc 54.6% opp 42.9%  turnout 70%
+PH Malay 30% (PH target)             bloc  18 [13-22]  opp  10 [ 6-15]  P(>=15)  85.5%  P(>=19)  40.1%  bloc 48.1% opp 49.4%  turnout 70%
+Chinese turnout falls to 50%         bloc  24 [22-25]  opp   4 [ 3- 6]  P(>=15) 100.0%  P(>=19)  99.8%  bloc 65.0% opp 32.6%  turnout 67%
+Chinese turnout rises to 72%         bloc  23 [21-25]  opp   5 [ 3- 7]  P(>=15)  99.9%  P(>=19)  99.0%  bloc 59.6% opp 37.8%  turnout 74%
+Pact leaks (10% of bloc Malays)      bloc  23 [20-25]  opp   5 [ 3- 8]  P(>=15)  99.8%  P(>=19)  98.5%  bloc 59.4% opp 38.1%  turnout 70%
+Bersatu transfer fails               bloc  24 [22-25]  opp   4 [ 3- 6]  P(>=15) 100.0%  P(>=19)  99.7%  bloc 63.1% opp 34.4%  turnout 70%
+Bersatu transfer works               bloc  24 [21-25]  opp   4 [ 3- 7]  P(>=15)  99.9%  P(>=19)  99.3%  bloc 61.9% opp 35.6%  turnout 70%
+Double the seat-level error          bloc  23 [19-25]  opp   5 [ 3- 9]  P(>=15)  99.8%  P(>=19)  95.9%  bloc 62.2% opp 35.3%  turnout 70%
+
+Malay-support sweep (median bloc seats, P(bloc>=15), P(bloc>=19), opp vote)
+  10%: 24  100.0%  100.0%  36.4%
+  15%: 23  100.0%  99.6%  39.7%
+  20%: 22  100.0%  96.0%  42.9%
+  25%: 20  98.8%  78.0%  46.2%
+  30%: 18  88.6%  38.5%  49.4%
+  35%: 14  50.0%  8.2%  52.7%
+  40%: 11  11.2%  0.5%  56.0%
+  45%: 7  0.5%  0.0%  59.3%
+
+Opposition share by parliament seat, model 2026 v GE15 PH
+                       model26   ge15    gap
+parlimen                                   
+P.134 Masjid Tanah      0.171  0.136  0.035
+P.135 Alor Gajah        0.321  0.386 -0.065
+P.136 Tangga Batu       0.294  0.310 -0.016
+P.137 Hang Tuah Jaya    0.387  0.417 -0.030
+P.138 Kota Melaka       0.548  0.601 -0.053
+P.139 Jasin             0.244  0.279 -0.035
+
+Base detail: PH seats median 4, Bersatu 0, third-party 0.00, PN seats within bloc 3
+Seat count distribution, bloc: {20: '1.0%', 21: '2.6%', 22: '7.0%', 23: '20.4%', 24: '52.5%', 25: '14.3%', 26: '1.3%'}
+
+              seat  bloc_party opp_party  ph21_share  malay_est  median_margin_bloc_minus_opp  p_bloc  p_opposition  battleground
+N20 Kota Laksamana BN-nonMalay        PH       0.808      0.122                        -0.474   0.002         0.998             0
+  N22 Bandar Hilir BN-nonMalay        PH       0.812      0.152                        -0.452   0.003         0.997             0
+      N19 Kesidang          PN        PH       0.659      0.374                        -0.245   0.057         0.943             0
+    N16 Ayer Keroh          PN        PH       0.600      0.421                        -0.166   0.148         0.852             1
+   N13 Paya Rumput          PN        PH       0.360      0.554                         0.189   0.872         0.128             1
+   N17 Bukit Katil          PN        PH       0.416      0.652                         0.200   0.882         0.118             1
+   N08 Machap Jaya BN-nonMalay        PH       0.349      0.517                         0.265   0.945         0.055             0
+        N24 Bemban          PN   Bersatu       0.254      0.616                         0.289   0.948         0.052             0
+        N21 Duyong          BN        PH       0.367      0.600                         0.282   0.954         0.046             0
+N15 Pengkalan Batu          BN        PH       0.348      0.600                         0.283   0.955         0.045             0
+N09 Durian Tunggal          BN        PH       0.344      0.598                         0.299   0.964         0.036             0
+         N07 Gadek BN-nonMalay        PH       0.321      0.658                         0.356   0.980         0.020             0
+        N06 Rembia          BN        PH       0.331      0.723                         0.374   0.985         0.015             0
+      N14 Kelebang BN-nonMalay        PH       0.318      0.684                         0.382   0.986         0.014             0
+        N10 Asahan          BN        PH       0.267      0.653                         0.403   0.990         0.010             0
+           N25 Rim          BN        PH       0.243      0.713                         0.460   0.996         0.004             0
+      N27 Merlimau          BN        PH       0.247      0.740                         0.477   0.996         0.004             0
+     N23 Telok Mas          BN        PH       0.277      0.740                         0.460   0.996         0.004             0
+  N11 Sungai Udang          BN   Bersatu       0.131      0.810                         0.522   0.998         0.002             0
+         N04 Lendu          BN   Bersatu       0.164      0.824                         0.613   0.999         0.001             0
+  N01 Kuala Linggi          BN        PH       0.247      0.890                         0.567   0.999         0.001             0
+    N18 Ayer Molek          BN        PH       0.197      0.863                         0.610   0.999         0.001             0
+ N12 Pantai Kundor          BN   Bersatu       0.283      0.810                         0.593   0.999         0.001             0
+N02 Tanjung Bidara          BN        PH       0.068      0.925                         0.776   1.000         0.000             0
+  N05 Taboh Naning          BN        PH       0.185      0.843                         0.606   1.000         0.000             0
+    N03 Ayer Limau          BN        PH       0.108      0.912                         0.722   1.000         0.000             0
+        N26 Serkam          BN        PH       0.132      0.937                         0.698   1.000         0.000             0
+ N28 Sungai Rambai          BN        PH       0.172      0.889                         0.640   1.000         0.000             0

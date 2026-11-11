@@ -1,0 +1,70 @@
+GE14-derived support, fixed before scoring
+  Malay   {'BN': 0.565, 'PH': 0.286, 'PAS': 0.148}
+  Chinese {'BN': 0.031, 'PH': 0.969, 'PAS': 0.0}
+  Fit error on six GE14 seats: 2.4 pts
+
+TEST A: blind three-way forecast
+  Seats  BN 19 [13-23]  PH 8 [5-14]  PN 0 [0-2]   (actual BN 21, PH 5, PN 2)
+  Most-likely winner correct: 20/28   Brier 0.318
+  Statewide vote  BN 40.0%  PH 37.3%  PN 21.2%   (actual BN 38.4%, PH 35.8%, PN 24.3%)
+  Seat vote error (mean abs, pts)  BN 5.3  PH 6.3  PN 6.6
+  Actual seat share inside 90% range  BN 82%  PH 79%  PN 86%
+  P(BN>=15) 91.9%   P(BN>=19) 61.9%   P(BN>=21) 35.0%   turnout 65% (actual 65.85%)
+
+Test A, sensitivity to the one judgement call (share of PH's Malay vote leaving with Bersatu)
+  20%: BN 17 PH 11 PN 0; correct 21/28
+  35%: BN 18 PH 10 PN 0; correct 20/28
+  50%: BN 19 PH 8 PN 0; correct 20/28
+  65%: BN 20 PH 7 PN 0; correct 23/28
+  80%: BN 21 PH 6 PN 0; correct 23/28
+
+TEST B: leave-one-out, knowing the statewide mood
+  Seats  BN 19 [16-21]  PH 8 [6-10]  PN 1 [0-2]   (actual BN 21, PH 5, PN 2)
+  Most-likely winner correct: 21/28   Brier 0.337
+  Statewide vote  BN 39.3%  PH 35.7%  PN 23.6%   (actual BN 38.4%, PH 35.8%, PN 24.3%)
+  Seat vote error (mean abs, pts)  BN 5.8  PH 4.9  PN 5.2
+  Actual seat share inside 90% range  BN 86%  PH 93%  PN 89%
+  P(BN>=15) 99.8%   P(BN>=19) 65.4%   P(BN>=21) 16.8%   turnout nan% (actual 65.85%)
+  Seat error sd (pts)  BN 7.6  PH 5.8  PN 7.0
+
+Benchmarks
+  Hindsight 'BN everywhere': 21/28 (needs the answer to know BN was the right party to pick)
+  Simple rule, PH if under 50% Malay, else BN: 25/28
+  Ilham Centre poll (19 Nov 2021): called 18 seats, 15 correct; 10 left uncertain
+  Model on Ilham's 18 called seats: 14/18; on its 10 uncertain seats: 6/10
+
+              seat  malay_est actual blind_pick  blind_p_actual loo_pick  loo_p_actual  bn_actual  bn_blind  ph_actual  ph_blind  pn_actual  pn_blind
+  N01 Kuala Linggi      0.890     BN         BN           0.983       BN         0.931      0.510     0.512      0.247     0.210      0.236     0.263
+N02 Tanjung Bidara      0.925     BN         BN           0.985       BN         0.964      0.491     0.528      0.068     0.186      0.441     0.271
+    N03 Ayer Limau      0.912     BN         BN           0.987       BN         0.968      0.519     0.530      0.108     0.188      0.373     0.268
+         N04 Lendu      0.824     BN         BN           0.974       BN         0.933      0.639     0.488      0.164     0.248      0.197     0.249
+  N05 Taboh Naning      0.843     BN         BN           0.981       BN         0.957      0.572     0.501      0.185     0.232      0.243     0.253
+        N06 Rembia      0.723     BN         BN           0.935       BN         0.971      0.416     0.458      0.331     0.302      0.240     0.225
+         N07 Gadek      0.658     BN         BN           0.879       BN         0.994      0.394     0.445      0.321     0.330      0.266     0.210
+   N08 Machap Jaya      0.517     BN         PH           0.262       PH         0.207      0.467     0.364      0.349     0.423      0.150     0.198
+N09 Durian Tunggal      0.598     BN         PH           0.453       BN         0.508      0.406     0.389      0.344     0.400      0.244     0.195
+        N10 Asahan      0.653     BN         BN           0.797       BN         0.831      0.568     0.423      0.267     0.339      0.137     0.223
+  N11 Sungai Udang      0.810     PN         BN           0.017       BN         0.043      0.402     0.480      0.131     0.260      0.436     0.245
+ N12 Pantai Kundor      0.810     BN         BN           0.962       BN         0.936      0.400     0.475      0.283     0.264      0.317     0.246
+   N13 Paya Rumput      0.554     BN         PH           0.201       PH         0.154      0.397     0.360      0.360     0.440      0.231     0.185
+      N14 Kelebang      0.684     BN         BN           0.761       BN         0.717      0.385     0.421      0.318     0.347      0.297     0.216
+N15 Pengkalan Batu      0.600     BN         PH           0.414       PH         0.407      0.358     0.384      0.348     0.405      0.198     0.196
+    N16 Ayer Keroh      0.421     PH         PH           0.979       PH         0.993      0.243     0.304      0.600     0.498      0.157     0.183
+   N17 Bukit Katil      0.652     PH         BN           0.348       BN         0.304      0.351     0.407      0.416     0.370      0.227     0.209
+    N18 Ayer Molek      0.863     BN         BN           0.983       BN         0.956      0.511     0.506      0.197     0.222      0.285     0.257
+      N19 Kesidang      0.374     PH         PH           0.997       PH         1.000      0.202     0.272      0.659     0.538      0.139     0.176
+N20 Kota Laksamana      0.122     PH         PH           1.000       PH         1.000      0.121     0.124      0.808     0.735      0.071     0.126
+        N21 Duyong      0.600     BN         PH           0.403       PH         0.377      0.384     0.383      0.367     0.406      0.235     0.196
+  N22 Bandar Hilir      0.152     PH         PH           1.000       PH         1.000      0.117     0.154      0.812     0.702      0.057     0.129
+     N23 Telok Mas      0.740     BN         BN           0.890       BN         0.862      0.430     0.443      0.277     0.312      0.283     0.229
+        N24 Bemban      0.616     PN         BN           0.005       BN         0.003      0.319     0.419      0.254     0.366      0.346     0.200
+           N25 Rim      0.713     BN         BN           0.927       BN         0.973      0.453     0.456      0.243     0.306      0.304     0.223
+        N26 Serkam      0.937     BN         BN           0.985       BN         0.974      0.433     0.536      0.132     0.175      0.426     0.273
+      N27 Merlimau      0.740     BN         BN           0.945       BN         0.949      0.584     0.462      0.247     0.294      0.168     0.229
+ N28 Sungai Rambai      0.889     BN         BN           0.981       BN         0.950      0.481     0.512      0.172     0.210      0.337     0.263
+
+Calibration of blind picks
+  stated 33%-60%: 3 seats, average stated 57%, actually right 0%
+  stated 60%-80%: 6 seats, average stated 74%, actually right 33%
+  stated 80%-95%: 5 seats, average stated 92%, actually right 100%
+  stated 95%-100%: 14 seats, average stated 98%, actually right 93%
