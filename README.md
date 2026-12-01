@@ -6,6 +6,27 @@ A personal data science project. It forecasts the 28 seats in the Melaka state e
 
 **[View the interactive seat map and forecast](https://claude.ai/artifact/TCTMCWpuFM2cHCndqpBw5r)**: the predicted winner in each of the 28 seats, with candidate names, a colour-coded map and plain-language confidence ratings. Its source is in [`web/melaka-2026-seat-forecast.html`](web/melaka-2026-seat-forecast.html).
 
+## Result vs forecast (polls held 14 November 2026)
+
+The forecast picked the right winner in **all 28 seats**, and the party totals matched the official result exactly.
+
+| | BN | PN | PH | Others |
+|---|---|---|---|---|
+| Forecast | 21 | 3 | 4 | 0 |
+| Result | 21 | 3 | 4 | 0 |
+
+| Measure | Combined | ML | Simulation |
+|---|---|---|---|
+| Winners correct | 28 of 28 | 28 of 28 | 28 of 28 |
+| Brier score (0 is perfect) | 0.005 | 0.010 | 0.002 |
+| Upsets expected from the stated chances | 1.1 | 1.5 | 0.7 |
+
+- **Seats to watch:** all went the predicted way, and none was close. Ayer Keroh, the least certain call, went to PH by 5,604 votes; Kesidang, Bukit Katil and Paya Rumput by 6,600 to 9,400.
+- **Closest seats were missed:** the two narrowest wins were Machap Jaya (2,236, rated 94%) and Pantai Kundor (2,752, rated 99.9%). Forecast confidence only loosely tracked the size of the win (rank correlation 0.28 with the raw vote majority, which is not adjusted for seat size).
+- **Caution:** one election is a small test. No upsets against about one expected happens roughly one time in three by chance.
+
+Seat-by-seat winners and majorities: [`data/raw/melaka_2026_results.csv`](data/raw/melaka_2026_results.csv). They were compiled from news reports (FMT, StartupMelaka, ElectionData.MY, Wikipedia) and may differ by a few votes from the official gazette.
+
 ## Forecast (version 4, 11 November 2026)
 
 Version 4 adds candidate incumbency (whether each seat's 2021 winner is standing again) to the machine learning model, and fixes an incumbency error in the simulation.

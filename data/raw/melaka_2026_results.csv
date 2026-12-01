@@ -1,0 +1,29 @@
+seat_code,seat_name,winner,party,side,majority,source
+N01,Kuala Linggi,Rosli Abdullah,UMNO,BN,4883,StartupMelaka results table; FMT winners list
+N02,Tanjung Bidara,Ab Rauf Yusoh,UMNO,BN,8615,StartupMelaka results table; FMT winners list
+N03,Ayer Limau,Hameed Mytheen Kunju Basheer,UMNO,BN,8753,StartupMelaka results table; FMT winners list
+N04,Lendu,Abdul Hakim Abdul Wahid,UMNO,BN,6085,FMT live results
+N05,Taboh Naning,Zulkiflee Md Zain,UMNO,BN,5027,StartupMelaka results table
+N06,Rembia,Ahmad Norazril Abd Aziz,UMNO,BN,5993,StartupMelaka results table
+N07,Gadek,S Nadarajah,MIC,BN,3514,StartupMelaka results table
+N08,Machap Jaya,Ngwe Hee Sem,MCA,BN,2236,FMT winners list (slimmest majority)
+N09,Durian Tunggal,Mustafa Musa,UMNO,BN,4647,StartupMelaka results table
+N10,Asahan,Fairul Nizam Roslan,UMNO,BN,9158,StartupMelaka results table
+N11,Sungai Udang,Rais Yasin,UMNO,BN,16214,FMT winners list (largest majority)
+N12,Pantai Kundor,Tuminah Kadi,UMNO,BN,2752,FMT winners list
+N13,Paya Rumput,Rafie Ahmad,PAS,PN,7185,FMT winners list
+N14,Kelebang,Lim Ban Hong,MCA,BN,7035,FMT winners list; ElectionData.MY
+N15,Pengkalan Batu,Siti Aisyah Mahmood,UMNO,BN,6358,FMT winners list
+N16,Ayer Keroh,Kerk Chee Yee,DAP,PH,5604,FMT winners list; Wikipedia
+N17,Bukit Katil,Muhammad Ridzuan Mohd Sarif,PAS,PN,6607,FMT live results; Wikipedia
+N18,Ayer Molek,Mohd Ridhwan Mohd Ali,UMNO,BN,13108,FMT winners list; ElectionData.MY
+N19,Kesidang,Allex Seah Shoo Chin,DAP,PH,9352,FMT analysis
+N20,Kota Laksamana,Low Chee Leong,DAP,PH,9424,FMT analysis
+N21,Duyong,Mohd Noor Helmy Abdul Halem,UMNO,BN,10040,Wikipedia; ElectionData.MY
+N22,Bandar Hilir,Leng Chau Yen,DAP,PH,7857,FMT analysis
+N23,Telok Mas,Abdul Razak Abdul Rahman,UMNO,BN,11114,FMT winners list
+N24,Bemban,Mohd Yadzil Yaakub,WAWASAN,PN,7741,ElectionData.MY
+N25,Rim,Khaidirah Abu Zahar,UMNO,BN,7090,ElectionData.MY
+N26,Serkam,Azman Abdullah,UMNO,BN,12689,FMT winners list
+N27,Merlimau,Akmal Saleh,UMNO,BN,8724,FMT live results; Wikipedia
+N28,Sungai Rambai,Jezlee Pit,UMNO,BN,7498,FMT winners list

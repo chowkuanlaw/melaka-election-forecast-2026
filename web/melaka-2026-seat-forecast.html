@@ -124,15 +124,46 @@ footer a{color:var(--accent)}
 @media (max-width:600px){#mapMain .maplabel{font-size:34px;stroke-width:5px}}
 @media (max-width:820px){.summary{grid-template-columns:1fr}.how{grid-template-columns:repeat(2,minmax(0,1fr))}footer{grid-template-columns:1fr}}
 @media (max-width:440px){.how{grid-template-columns:1fr}.total .n{font-size:2.8rem}.strip{gap:2px}}
+
+.results{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:22px;display:flex;flex-direction:column;gap:18px}
+.results-head{display:flex;flex-direction:column;gap:6px}
+.verdict{font-size:1.02rem;max-width:68ch}
+.verdict b{font-weight:600}
+.score{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.score div{background:var(--surface-2);border-radius:10px;padding:14px;display:flex;flex-direction:column;gap:4px;min-width:0}
+.score .big{font-family:var(--display);font-weight:800;font-size:2rem;line-height:1.05;font-variant-numeric:tabular-nums}
+.score .lab{font-weight:600;font-size:.92rem}
+.score p{font-size:.82rem;color:var(--muted)}
+.vs{max-width:560px;display:grid;grid-template-columns:auto repeat(4,minmax(0,1fr));gap:4px 12px;font-size:.88rem;align-items:center;font-variant-numeric:tabular-nums}
+.vs .h{color:var(--muted);font-size:.76rem;text-transform:uppercase;letter-spacing:.05em;font-weight:600}
+.vs .r{font-weight:600}
+.findings{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:6px;color:var(--muted);font-size:.9rem;max-width:72ch}
+.findings b{color:var(--fg);font-weight:600}
+.mchart{display:flex;flex-direction:column;gap:3px}
+.mrow{display:grid;grid-template-columns:minmax(120px,170px) 76px minmax(0,1fr);gap:10px;align-items:center;font-size:.84rem;border-radius:4px;padding:1px 4px;cursor:pointer}
+.mrow:hover,.mrow:focus-visible{background:var(--surface-2);outline:none}
+.mrow .nm{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.mrow .nm .code{font-size:.72rem}
+.mrow .pc{font-variant-numeric:tabular-nums;color:var(--muted);display:flex;gap:6px;align-items:center}
+.mrow .track{position:relative;height:16px;display:flex;align-items:center;gap:8px;min-width:0}
+.mrow .fill{height:12px;width:var(--w);min-width:4px;background:var(--c);border-radius:0 4px 4px 0;flex:none}
+.mrow .val{font-variant-numeric:tabular-nums;color:var(--muted);font-size:.78rem;white-space:nowrap}
+.mhead{display:grid;grid-template-columns:minmax(120px,170px) 76px minmax(0,1fr);gap:10px;padding:0 4px 4px;font-size:.74rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em;font-weight:600;border-bottom:1px solid var(--line);margin-bottom:4px}
+.result{display:flex;gap:8px;align-items:center;font-size:.86rem;background:var(--surface-2);border-radius:8px;padding:7px 10px}
+.result b{font-weight:600}
+.tick{flex:none;width:18px;height:18px;border-radius:50%;background:var(--safe);color:var(--surface);display:grid;place-items:center;font-size:.72rem;font-weight:800}
+.tick.miss{background:var(--toss)}
+@media (max-width:820px){.score{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:520px){.mrow,.mhead{grid-template-columns:minmax(0,1.2fr) 52px minmax(0,1fr);gap:6px}.mrow .nm .code{display:none}.mrow .nm{white-space:normal;line-height:1.2}.score .big{font-size:1.5rem}.vs{font-size:.8rem;gap:4px 8px}}
 @media (prefers-reduced-motion:no-preference){.card{transition:outline-color .3s}}
 </style>
 
 <div class="wrap">
   <header>
-    <span class="eyebrow">PRN Melaka · Polling day 14 November 2026</span>
+    <span class="eyebrow">PRN Melaka · Polling day 14 November 2026 · Results in</span>
     <h1>Who is likely to win each seat in Melaka</h1>
     <p class="lede">A statistical forecast for all 28 state seats, showing the candidate expected to win and how sure the model is. It is a computer model built from past results and public data, not an opinion poll.</p>
-    <span class="notice"><b>Forecast date:</b> 11 November 2026 · BN and PN are standing as one pact</span>
+    <span class="notice"><b>Forecast date:</b> 11 November 2026 · <b>Results added:</b> 1 December 2026</span>
   </header>
 
   <section class="summary" aria-label="Overall forecast">
@@ -145,6 +176,41 @@ footer a{color:var(--accent)}
       <p class="strip-note">Each block is one seat, coloured by the predicted winner. Paler blocks are less certain. 15 seats make a majority, 19 a two-thirds majority. Tap a block to jump to that seat.</p>
       <div class="legend" id="legend"></div>
     </div>
+  </section>
+
+
+  <section class="results" aria-label="How the forecast compared with the result">
+    <div class="results-head">
+      <span class="eyebrow">The result</span>
+      <h2>How the forecast did</h2>
+      <p class="verdict">The forecast picked the right winner in <b>all 28 seats</b>, and its seat totals matched the official result exactly: <b>BN 21, PN 3, PH 4</b>. The BN-PN pact won the two-thirds majority the model gave a 99% chance.</p>
+    </div>
+    <div class="score">
+      <div><span class="big">28 of 28</span><span class="lab">Winners correct</span><p>Every predicted winner's party won the seat.</p></div>
+      <div><span class="big">24 – 4</span><span class="lab">Seat total, exact</span><p>BN-PN 24, PH 4. Forecast was 24 and 4.</p></div>
+      <div><span class="big">0 vs 1.1</span><span class="lab">Upsets: actual vs expected</span><p>The chances implied about 1 surprise. None came.</p></div>
+      <div><span class="big">0.005</span><span class="lab">Brier score</span><p>Accuracy of the chances. 0 is perfect; 0.25 is a coin toss.</p></div>
+    </div>
+    <div class="vs" role="table" aria-label="Seats by party, forecast versus result">
+      <span role="columnheader"></span><span class="h" role="columnheader">BN</span><span class="h" role="columnheader">PN</span><span class="h" role="columnheader">PH</span><span class="h" role="columnheader">Others</span>
+      <span class="h" role="rowheader">Forecast</span><span>21</span><span>3</span><span>4</span><span>0</span>
+      <span class="h" role="rowheader">Result</span><span class="r">21</span><span class="r">3</span><span class="r">4</span><span class="r">0</span>
+    </div>
+    <ul class="findings">
+      <li><b>The four seats to watch all went the predicted way, and none was close.</b> Ayer Keroh, the least certain call (74%), was won by PH by 5,604 votes. Kesidang, Bukit Katil and Paya Rumput were won by 6,600 to 9,400 votes.</li>
+      <li><b>The model did not foresee which seats would be tightest.</b> The two narrowest wins, Machap Jaya (2,236) and Pantai Kundor (2,752), were rated Likely and Safe. Pantai Kundor had a 99.9% chance, yet was the second-closest seat.</li>
+      <li><b>Its chances were, if anything, a little cautious.</b> They implied about one upset across the 28 seats, and there were none. That is a common outcome (about a one-in-three chance), so one election cannot show the model is too cautious.</li>
+      <li><b>One election is a small test.</b> In past backtests the model's statewide error ranged from 5 to 21 points. Melaka 2026 was a good night for it, not proof it will always be this close.</li>
+    </ul>
+    <div class="results-head">
+      <h2>Winning majority in each seat, by forecast confidence</h2>
+      <p class="small">Seats are ordered from the least certain forecast at the top to the most certain at the bottom. Bar length is the winner's majority in votes, coloured by the winning party. If confidence tracked closeness, the bars would grow longer down the list; they only loosely do. Tap a row to jump to that seat.</p>
+    </div>
+    <div>
+      <div class="mhead" aria-hidden="true"><span>Seat</span><span>Chance</span><span>Majority (votes)</span></div>
+      <div class="mchart" id="mchart" role="list" aria-label="Actual majority in each seat, ordered by forecast confidence"></div>
+    </div>
+    <div class="legend" id="legend3"></div>
   </section>
 
   <section class="mapcard" aria-label="Map of predicted winners">
@@ -198,6 +264,7 @@ footer a{color:var(--accent)}
         <li>Seat boundaries: Department of Statistics Malaysia (OpenDOSM), used under its Open Data Licence. This is not an official map.</li>
       </ul>
       <p class="small">Code, data and full method: <a href="https://github.com/chowkuanlaw/melaka-election-forecast-2026" target="_blank" rel="noopener">github.com/chowkuanlaw/melaka-election-forecast-2026</a></p>
+      <p class="small">Results: Election Commission totals as reported by FMT, Bernama and Malay Mail; seat majorities from FMT's winners list, StartupMelaka, ElectionData.MY and Wikipedia. Majorities were compiled from news reports and may differ by a few votes from the official gazette.</p>
       <p class="small">Sources: The Star (candidates), Malay Mail and FMT (past results), Thevesh/analysis-election-msia and ElectionData.MY (census, voter rolls and past elections).</p>
     </section>
   </footer>
@@ -205,6 +272,7 @@ footer a{color:var(--accent)}
 
 <script>
 const SEATS = [{"code": "N01", "seat": "Kuala Linggi", "winner": "Datuk Rosli @ Tok Li", "party": "UMNO", "side": "BN", "inc": true, "p": 0.999, "p_ml": 0.999, "p_sim": 0.999, "others": [{"name": "Mukhlis Mubin", "party": "AMANAH", "side": "PH"}, {"name": "Dr Farhana Hamzah", "party": "BERSAMA", "side": "Bersama"}]}, {"code": "N02", "seat": "Tanjung Bidara", "winner": "Ab Rauf Bin Yusoh", "party": "UMNO", "side": "BN", "inc": true, "p": 1.0, "p_ml": 0.999, "p_sim": 1.0, "others": [{"name": "Yunazri Mustamiri", "party": "PKR", "side": "PH"}]}, {"code": "N03", "seat": "Ayer Limau", "winner": "Datuk Hj Hameed", "party": "UMNO", "side": "BN", "inc": true, "p": 1.0, "p_ml": 0.999, "p_sim": 1.0, "others": [{"name": "Mejar (B) Haji Mohd Jaini", "party": "PKR", "side": "PH"}]}, {"code": "N04", "seat": "Lendu", "winner": "Abdul Hakim Abdul Wahid", "party": "UMNO", "side": "BN", "inc": false, "p": 0.999, "p_ml": 0.999, "p_sim": 0.999, "others": [{"name": "Nazri Bin Ramli", "party": "BERSATU", "side": "Bersatu"}]}, {"code": "N05", "seat": "Taboh Naning", "winner": "Acik Zul", "party": "UMNO", "side": "BN", "inc": false, "p": 0.999, "p_ml": 0.997, "p_sim": 1.0, "others": [{"name": "Ajue Sahat", "party": "AMANAH", "side": "PH"}]}, {"code": "N06", "seat": "Rembia", "winner": "Azril Aziz", "party": "UMNO", "side": "BN", "inc": false, "p": 0.978, "p_ml": 0.97, "p_sim": 0.985, "others": [{"name": "Ustaz Aman Akil", "party": "BERSAMA", "side": "Bersama"}, {"name": "Khuzaire Kamal", "party": "PKR", "side": "PH"}]}, {"code": "N07", "seat": "Gadek", "winner": "Nadarajah Sellappa", "party": "MIC", "side": "BN", "inc": false, "p": 0.949, "p_ml": 0.917, "p_sim": 0.98, "others": [{"name": "Jegan K", "party": "DAP", "side": "PH"}, {"name": "Laveen Bala", "party": "BERSAMA", "side": "Bersama"}, {"name": "Laila Norinda Maon", "party": "PUTRA", "side": "Putra"}]}, {"code": "N08", "seat": "Machap Jaya", "winner": "Ngwe Hee Sem (Ah Sem)", "party": "MCA", "side": "BN", "inc": true, "p": 0.936, "p_ml": 0.928, "p_sim": 0.945, "others": [{"name": "Ginie Lim", "party": "PKR", "side": "PH"}, {"name": "Prasanth Kumar Brakasam", "party": "BERSAMA", "side": "Bersama"}]}, {"code": "N09", "seat": "Durian Tunggal", "winner": "Cikgu Mustafa Musa", "party": "UMNO", "side": "BN", "inc": false, "p": 0.926, "p_ml": 0.888, "p_sim": 0.964, "others": [{"name": "Ashraf Minghat", "party": "AMANAH", "side": "PH"}]}, {"code": "N10", "seat": "Asahan", "winner": "Fairul Nizam (Along)", "party": "UMNO", "side": "BN", "inc": true, "p": 0.989, "p_ml": 0.987, "p_sim": 0.99, "others": [{"name": "Denesh", "party": "PKR", "side": "PH"}]}, {"code": "N11", "seat": "Sungai Udang", "winner": "Datuk Rais bin Yasin", "party": "UMNO", "side": "BN", "inc": false, "p": 0.999, "p_ml": 0.999, "p_sim": 0.999, "others": [{"name": "Mejar (B) Abdullah bin Mahadi", "party": "BERSATU", "side": "Bersatu"}, {"name": "Ridzuan Rahman", "party": "BERSAMA", "side": "Bersama"}]}, {"code": "N12", "seat": "Pantai Kundor", "winner": "Tuminah Kadi", "party": "UMNO", "side": "BN", "inc": true, "p": 0.999, "p_ml": 0.999, "p_sim": 0.999, "others": [{"name": "Dr. Asmah Samat", "party": "BERSATU", "side": "Bersatu"}]}, {"code": "N13", "seat": "Paya Rumput", "winner": "Haji Rafie Ahmad", "party": "PAS", "side": "PN", "inc": false, "p": 0.857, "p_ml": 0.842, "p_sim": 0.872, "others": [{"name": "Abdul Rashid @ Rashid Karimi", "party": "BERSAMA", "side": "Bersama"}, {"name": "Datuk Azman Abidin", "party": "PKR", "side": "PH"}]}, {"code": "N14", "seat": "Kelebang", "winner": "Datuk Wira Lim Ban Hong", "party": "MCA", "side": "BN", "inc": true, "p": 0.974, "p_ml": 0.962, "p_sim": 0.986, "others": [{"name": "Farzana Hayani / Nana", "party": "PKR", "side": "PH"}, {"name": "Dato' Sri Mohamad Ali", "party": "BERSATU", "side": "Bersatu"}, {"name": "Young Jie Yu", "party": "BERSAMA", "side": "Bersama"}]}, {"code": "N15", "seat": "Pengkalan Batu", "winner": "Siti Aisyah Mahmood", "party": "UMNO", "side": "BN", "inc": false, "p": 0.93, "p_ml": 0.905, "p_sim": 0.955, "others": [{"name": "Goh Han @ Goh Han Koon", "party": "BERSAMA", "side": "Bersama"}, {"name": "Jason Tze-Xi Nathan", "party": "DAP", "side": "PH"}, {"name": "Datuk Norhizam bin Hassan Baktee", "party": "BERSATU", "side": "Bersatu"}]}, {"code": "N16", "seat": "Ayer Keroh", "winner": "Kerk Chee Yee", "party": "DAP", "side": "PH", "inc": true, "p": 0.738, "p_ml": 0.624, "p_sim": 0.852, "others": [{"name": "Muhaimin Lau / Alan Lau", "party": "BERSAMA", "side": "Bersama"}, {"name": "Michael Gan", "party": "GERAKAN", "side": "PN"}, {"name": "Mohd Hamnaim bin Mohamad", "party": "BERSATU", "side": "Bersatu"}]}, {"code": "N17", "seat": "Bukit Katil", "winner": "Ridzuan Sarif", "party": "PAS", "side": "PN", "inc": false, "p": 0.853, "p_ml": 0.823, "p_sim": 0.882, "others": [{"name": "Adly Zahari", "party": "AMANAH", "side": "PH"}, {"name": "Abu Bakar bin Hj Sabudin", "party": "IND", "side": "Independent"}, {"name": "Dr Aliza binti Che Amran", "party": "BERSAMA", "side": "Bersama"}]}, {"code": "N18", "seat": "Ayer Molek", "winner": "Mohd Ridhwan Mohd Ali", "party": "UMNO", "side": "BN", "inc": false, "p": 0.999, "p_ml": 0.999, "p_sim": 0.999, "others": [{"name": "Hakimin Mokhtar", "party": "PKR", "side": "PH"}]}, {"code": "N19", "seat": "Kesidang", "winner": "Allex Seah Shoo Chin", "party": "DAP", "side": "PH", "inc": true, "p": 0.877, "p_ml": 0.811, "p_sim": 0.943, "others": [{"name": "Dr Bryan Kek", "party": "BERSAMA", "side": "Bersama"}, {"name": "Albert Kok", "party": "WAWASAN", "side": "PN"}]}, {"code": "N20", "seat": "Kota Laksamana", "winner": "Low Chee Leong", "party": "DAP", "side": "PH", "inc": true, "p": 0.997, "p_ml": 0.996, "p_sim": 0.998, "others": [{"name": "Melvin Chua", "party": "MCA", "side": "BN"}, {"name": "Ethan Lim Zhi Hao", "party": "BERSAMA", "side": "Bersama"}]}, {"code": "N21", "seat": "Duyong", "winner": "Mohd Noor Helmy", "party": "UMNO", "side": "BN", "inc": true, "p": 0.941, "p_ml": 0.928, "p_sim": 0.954, "others": [{"name": "Poo Long Suan", "party": "DAP", "side": "PH"}]}, {"code": "N22", "seat": "Bandar Hilir", "winner": "Leng Chau Yen", "party": "DAP", "side": "PH", "inc": true, "p": 0.996, "p_ml": 0.994, "p_sim": 0.997, "others": [{"name": "Jasmine Lok", "party": "MCA", "side": "BN"}, {"name": "Ir. Dr. Rashidi Jalil", "party": "BERSAMA", "side": "Bersama"}]}, {"code": "N23", "seat": "Telok Mas", "winner": "Abdul Razak bin Abdul Rahman (Tok Ajak)", "party": "UMNO", "side": "BN", "inc": true, "p": 0.989, "p_ml": 0.981, "p_sim": 0.996, "others": [{"name": "Kapten (B) Mohamad Bin Jaafar", "party": "AMANAH", "side": "PH"}, {"name": "Hazwan Mustafa", "party": "BERSAMA", "side": "Bersama"}]}, {"code": "N24", "seat": "Bemban", "winner": "Dr Yadzil", "party": "WAWASAN", "side": "PN", "inc": true, "p": 0.983, "p_ml": 0.976, "p_sim": 0.989, "others": [{"name": "Muhammad Rabaie", "party": "BERSATU", "side": "Bersatu"}, {"name": "Dr Solehin Saleh", "party": "BERSAMA", "side": "Bersama"}, {"name": "Abd Halim Said", "party": "IND", "side": "Independent"}]}, {"code": "N25", "seat": "Rim", "winner": "Dira Abu Zahar", "party": "UMNO", "side": "BN", "inc": true, "p": 0.992, "p_ml": 0.987, "p_sim": 0.996, "others": [{"name": "Esma Eazreen", "party": "PKR", "side": "PH"}]}, {"code": "N26", "seat": "Serkam", "winner": "Datuk Azman Abdullah", "party": "UMNO", "side": "BN", "inc": false, "p": 0.999, "p_ml": 0.998, "p_sim": 1.0, "others": [{"name": "Along Faiq", "party": "PKR", "side": "PH"}, {"name": "Muhamad Saffie", "party": "BERSAMA", "side": "Bersama"}]}, {"code": "N27", "seat": "Merlimau", "winner": "Dr Akmal Saleh", "party": "UMNO", "side": "BN", "inc": true, "p": 0.992, "p_ml": 0.988, "p_sim": 0.996, "others": [{"name": "Ayu Hamzah", "party": "AMANAH", "side": "PH"}]}, {"code": "N28", "seat": "Sungai Rambai", "winner": "Jezlee Pit", "party": "UMNO", "side": "BN", "inc": false, "p": 0.999, "p_ml": 0.998, "p_sim": 1.0, "others": [{"name": "Aminuddin", "party": "AMANAH", "side": "PH"}, {"name": "Norrizan Bin Jantan", "party": "IND", "side": "Independent"}]}];
+const RESULTS = {"N01": {"winner": "Rosli Abdullah", "party": "UMNO", "side": "BN", "maj": 4883}, "N02": {"winner": "Ab Rauf Yusoh", "party": "UMNO", "side": "BN", "maj": 8615}, "N03": {"winner": "Hameed Mytheen Kunju Basheer", "party": "UMNO", "side": "BN", "maj": 8753}, "N04": {"winner": "Abdul Hakim Abdul Wahid", "party": "UMNO", "side": "BN", "maj": 6085}, "N05": {"winner": "Zulkiflee Md Zain", "party": "UMNO", "side": "BN", "maj": 5027}, "N06": {"winner": "Ahmad Norazril Abd Aziz", "party": "UMNO", "side": "BN", "maj": 5993}, "N07": {"winner": "S Nadarajah", "party": "MIC", "side": "BN", "maj": 3514}, "N08": {"winner": "Ngwe Hee Sem", "party": "MCA", "side": "BN", "maj": 2236}, "N09": {"winner": "Mustafa Musa", "party": "UMNO", "side": "BN", "maj": 4647}, "N10": {"winner": "Fairul Nizam Roslan", "party": "UMNO", "side": "BN", "maj": 9158}, "N11": {"winner": "Rais Yasin", "party": "UMNO", "side": "BN", "maj": 16214}, "N12": {"winner": "Tuminah Kadi", "party": "UMNO", "side": "BN", "maj": 2752}, "N13": {"winner": "Rafie Ahmad", "party": "PAS", "side": "PN", "maj": 7185}, "N14": {"winner": "Lim Ban Hong", "party": "MCA", "side": "BN", "maj": 7035}, "N15": {"winner": "Siti Aisyah Mahmood", "party": "UMNO", "side": "BN", "maj": 6358}, "N16": {"winner": "Kerk Chee Yee", "party": "DAP", "side": "PH", "maj": 5604}, "N17": {"winner": "Muhammad Ridzuan Mohd Sarif", "party": "PAS", "side": "PN", "maj": 6607}, "N18": {"winner": "Mohd Ridhwan Mohd Ali", "party": "UMNO", "side": "BN", "maj": 13108}, "N19": {"winner": "Allex Seah Shoo Chin", "party": "DAP", "side": "PH", "maj": 9352}, "N20": {"winner": "Low Chee Leong", "party": "DAP", "side": "PH", "maj": 9424}, "N21": {"winner": "Mohd Noor Helmy Abdul Halem", "party": "UMNO", "side": "BN", "maj": 10040}, "N22": {"winner": "Leng Chau Yen", "party": "DAP", "side": "PH", "maj": 7857}, "N23": {"winner": "Abdul Razak Abdul Rahman", "party": "UMNO", "side": "BN", "maj": 11114}, "N24": {"winner": "Mohd Yadzil Yaakub", "party": "WAWASAN", "side": "PN", "maj": 7741}, "N25": {"winner": "Khaidirah Abu Zahar", "party": "UMNO", "side": "BN", "maj": 7090}, "N26": {"winner": "Azman Abdullah", "party": "UMNO", "side": "BN", "maj": 12689}, "N27": {"winner": "Akmal Saleh", "party": "UMNO", "side": "BN", "maj": 8724}, "N28": {"winner": "Jezlee Pit", "party": "UMNO", "side": "BN", "maj": 7498}};
 const SIDE = {BN:{label:"BN",v:"--bn"},PN:{label:"PN",v:"--pn"},PH:{label:"PH",v:"--ph"},Bersatu:{label:"Bersatu",v:"--bersatu"},
   Bersama:{label:"Bersama",v:"--bersama"},Independent:{label:"Independent",v:"--ind"},Putra:{label:"Putra",v:"--putra"}};
 const col = s => `var(${(SIDE[s]||SIDE.Independent).v})`;
@@ -245,6 +313,14 @@ order.forEach(s => {
 document.getElementById("legend").innerHTML = ["BN","PN","PH"].map(k => `<span><i style="--c:${col(k)}"></i>${k}</span>`).join("");
 
 // cards
+const fmt = n => n.toLocaleString("en-US");
+const hit = s => RESULTS[s.code] && RESULTS[s.code].party === s.party;
+function resultLine(s){
+  const r = RESULTS[s.code]; if (!r) return "";
+  const ok = hit(s);
+  return `<div class="result"><span class="tick${ok?"":" miss"}" aria-hidden="true">${ok?"✓":"✗"}</span>
+    <span><b>Result: ${ok ? "won as forecast" : r.winner + " (" + r.party + ") won"}</b> · majority ${fmt(r.maj)} votes</span></div>`;
+}
 const grid = document.getElementById("grid");
 function card(s){
   const r = rating(s.p), pct = Math.round(s.p*100), shown = s.p >= .995 ? "Over 99%" : pct + "%";
@@ -256,6 +332,7 @@ function card(s){
       <div class="meta"><span class="party" style="--c:${col(s.side)}">${s.party}${s.party!==s.side?" · "+s.side:""}</span>${s.inc?'<span class="tag">Won this seat in 2021</span>':""}</div></div></div>
     <div class="chance"><div class="bar"><i style="--w:${pct}%;--c:${col(s.side)}"></i></div>
       <p><b>${shown} chance.</b> Wins in ${tenOutOf(s.p)} simulated elections.</p></div>
+    ${resultLine(s)}
     <div class="others"><span>Also standing</span><ul>${others}</ul></div>
   </article>`;
 }
@@ -287,7 +364,8 @@ const BY = Object.fromEntries(SEATS.map(s => [s.code, s]));
 const NS = "http://www.w3.org/2000/svg";
 const info = document.getElementById("mapInfo");
 function describe(s){ const r = rating(s.p); const shown = s.p >= .995 ? "over 99%" : Math.round(s.p*100) + "%";
-  return `<b>${s.code} ${s.seat}:</b> ${s.winner} (${s.party}) · ${r.t}, ${shown} chance`; }
+  const res = RESULTS[s.code];
+  return `<b>${s.code} ${s.seat}:</b> ${s.winner} (${s.party}) · ${r.t}, ${shown} chance` + (res ? ` · <b>${hit(s) ? "Won" : "Lost"}</b>, majority ${fmt(res.maj)}` : ""); }
 function highlight(code, on){ document.querySelectorAll(`[data-seat="${code}"]`).forEach(p => p.classList.toggle("on", on)); }
 function draw(svgId, shapes, labelled){
   const svg = document.getElementById(svgId);
@@ -321,4 +399,26 @@ box.setAttribute("class", "insetbox"); box.setAttribute("rx", 4); document.getEl
 draw("mapInset", MAP.inset, c => { const g = MAP.inset[c]; return g.lx > 12 && g.lx < 408 && g.ly > 12 && g.ly < MAP.insetH - 12; });
 document.getElementById("legend2").innerHTML = ["BN","PN","PH"].map(k => `<span><i style="--c:${col(k)}"></i>${k}</span>`).join("")
   + `<span><i style="--c:${col("BN")};opacity:.5"></i>Paler: less certain</span>`;
+
+// forecast vs result chart
+(function(){
+  const el = document.getElementById("mchart");
+  const max = Math.max(...Object.values(RESULTS).map(r => r.maj));
+  [...SEATS].sort((a,b) => a.p - b.p).forEach(s => {
+    const r = RESULTS[s.code], rt = rating(s.p), shown = s.p >= .995 ? ">99%" : Math.round(s.p*100) + "%";
+    const row = document.createElement("div");
+    row.className = "mrow"; row.tabIndex = 0; row.setAttribute("role", "listitem");
+    row.title = `${s.code} ${s.seat}: forecast ${rt.t} (${shown}) for ${s.party}. Result: ${r.winner} (${r.party}) won by ${fmt(r.maj)} votes.`;
+    row.setAttribute("aria-label", row.title);
+    row.innerHTML = `<span class="nm"><span class="code">${s.code}</span>${s.seat}</span>
+      <span class="pc"><span class="dot" style="--c:${rt.c}" aria-hidden="true"></span>${shown}</span>
+      <span class="track"><span class="fill" style="--w:calc((100% - 52px) * ${r.maj/max});--c:${col(r.side)}"></span><span class="val">${fmt(r.maj)}</span></span>`;
+    const go = () => jump(s.code);
+    row.addEventListener("click", go);
+    row.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); go(); } });
+    el.appendChild(row);
+  });
+  document.getElementById("legend3").innerHTML = ["BN","PN","PH"].map(k => `<span><i style="--c:${col(k)}"></i>${k} won</span>`).join("")
+    + ["Safe","Likely","Leaning"].map(t => `<span><span class="dot" style="--c:${rating({Safe:.99,Likely:.85,Leaning:.7}[t]).c};display:inline-block;margin-right:6px;vertical-align:-1px"></span>Forecast ${t}</span>`).join("");
+})();
 </script>
