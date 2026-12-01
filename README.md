@@ -4,7 +4,28 @@ A personal data science project. It forecasts the 28 seats in the Melaka state e
 
 > **This is a model, not a poll.** No Melaka opinion poll was available. The forecast relies on past results, census and voter-roll data, the 2026 line-ups, and stated assumptions. It is not an endorsement of any party or candidate.
 
-**[View the interactive seat map and forecast](https://claude.ai/artifact/TCTMCWpuFM2cHCndqpBw5r)**: the predicted winner in each of the 28 seats, with candidate names, a colour-coded map and plain-language confidence ratings. Its source is in [`web/melaka-2026-seat-forecast.html`](web/melaka-2026-seat-forecast.html).
+**[View the interactive seat map, forecast and results](https://chowkuanlaw.github.io/melaka-election-forecast-2026/)**: the predicted winner in each of the 28 seats, with candidate names, a colour-coded map, plain-language confidence ratings and the actual result. It is a single static page, [`docs/index.html`](docs/index.html), served by GitHub Pages.
+
+## Result vs forecast (polls held 14 November 2026)
+
+The forecast picked the right winner in **all 28 seats**, and the party totals matched the official result exactly.
+
+| | BN | PN | PH | Others |
+|---|---|---|---|---|
+| Forecast | 21 | 3 | 4 | 0 |
+| Result | 21 | 3 | 4 | 0 |
+
+| Measure | Combined | ML | Simulation |
+|---|---|---|---|
+| Winners correct | 28 of 28 | 28 of 28 | 28 of 28 |
+| Brier score (0 is perfect) | 0.005 | 0.010 | 0.002 |
+| Upsets expected from the stated chances | 1.1 | 1.5 | 0.7 |
+
+- **Seats to watch:** all went the predicted way, and none was close. Ayer Keroh, the least certain call, went to PH by 5,604 votes; Kesidang, Bukit Katil and Paya Rumput by 6,600 to 9,400.
+- **Closest seats were missed:** the two narrowest wins were Machap Jaya (2,236, rated 94%) and Pantai Kundor (2,752, rated 99.9%). Forecast confidence only loosely tracked the size of the win (rank correlation 0.28 with the raw vote majority, which is not adjusted for seat size).
+- **Caution:** one election is a small test. No upsets against about one expected happens roughly one time in three by chance.
+
+Seat-by-seat winners and majorities: [`data/raw/melaka_2026_results.csv`](data/raw/melaka_2026_results.csv). They were compiled from news reports (FMT, StartupMelaka, ElectionData.MY, Wikipedia) and may differ by a few votes from the official gazette.
 
 ## Forecast (version 4, 11 November 2026)
 
@@ -128,7 +149,7 @@ All random seeds are fixed. A full run takes about two minutes and rebuilds ever
 | `data/raw/melaka_2021_results.csv` | [Malay Mail, 21 Nov 2021](https://www.malaymail.com/amp/news/malaysia/2021/11/21/winners-and-losers-in-the-15th-melaka-state-election-a-detailed-account-of/2022468); totals match published party totals |
 | Johor 2026 and Negeri Sembilan 2026 results (in `ml/build_training_data.py`) | [FMT Johor](https://www.freemalaysiatoday.com/category/nation/2026/07/12/all-the-winners-of-the-16th-johor-state-election), [FMT Negeri Sembilan](https://www.freemalaysiatoday.com/category/nation/2026/08/02/all-the-winners-of-the-16th-negeri-sembilan-state-election); majorities checked against [ElectionData.MY](https://electiondata.my) in all 92 seats |
 | 2026 Melaka line-ups (in `simulation/prep_data.py`) | [The Star](https://www.thestar.com.my/news/nation/2026/11/01/bn-ph-one-on-one-in-nine-seats), [Malay Mail](https://www.malaymail.com/amp/news/malaysia/2026/10/31/friends-foes-and-four-awkward-clashes-whos-teaming-up-with-whom-in-the-melaka-polls/241283), [The Edge](https://theedgemalaysia.com/node/824058) |
-| Seat boundaries in `web/melaka-2026-seat-forecast.html` | [OpenDOSM](https://github.com/dosm-malaysia/data-open) (Department of Statistics Malaysia), Open Data Licence; not an official map |
+| Seat boundaries in `docs/index.html` | [OpenDOSM](https://github.com/dosm-malaysia/data-open) (Department of Statistics Malaysia), Open Data Licence; not an official map |
 | `data/raw/melaka_2026_candidates.csv` | [The Star's candidate table](https://www.thestar.com.my/news/nation/2026/10/31/interactive-melakas-28-seats---meet-the-candidates), with 2021 winners matched by name |
 | Reported voter make-up for 12 seats (in `simulation/prep_data.py`) | The Edge, The Vibes, FMT and The Malaysian Insight; listed in the code |
 | Malay support and turnout estimates | [Ong Kian Ming in The Edge](https://theedgemalaysia.com/node/813035) |
