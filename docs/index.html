@@ -1,5 +1,10 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Seat-by-seat forecast for the 2026 Melaka state election, compared with the actual results.">
 <title>Melaka 2026 Seat Forecast</title>
-<meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600&display=swap">
@@ -157,6 +162,8 @@ footer a{color:var(--accent)}
 @media (max-width:520px){.mrow,.mhead{grid-template-columns:minmax(0,1.2fr) 52px minmax(0,1fr);gap:6px}.mrow .nm .code{display:none}.mrow .nm{white-space:normal;line-height:1.2}.score .big{font-size:1.5rem}.vs{font-size:.8rem;gap:4px 8px}}
 @media (prefers-reduced-motion:no-preference){.card{transition:outline-color .3s}}
 </style>
+</head>
+<body>
 
 <div class="wrap">
   <header>
@@ -422,3 +429,5 @@ document.getElementById("legend2").innerHTML = ["BN","PN","PH"].map(k => `<span>
     + ["Safe","Likely","Leaning"].map(t => `<span><span class="dot" style="--c:${rating({Safe:.99,Likely:.85,Leaning:.7}[t]).c};display:inline-block;margin-right:6px;vertical-align:-1px"></span>Forecast ${t}</span>`).join("");
 })();
 </script>
+</body>
+</html>

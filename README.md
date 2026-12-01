@@ -4,7 +4,7 @@ A personal data science project. It forecasts the 28 seats in the Melaka state e
 
 > **This is a model, not a poll.** No Melaka opinion poll was available. The forecast relies on past results, census and voter-roll data, the 2026 line-ups, and stated assumptions. It is not an endorsement of any party or candidate.
 
-**[View the interactive seat map and forecast](https://claude.ai/artifact/TCTMCWpuFM2cHCndqpBw5r)**: the predicted winner in each of the 28 seats, with candidate names, a colour-coded map and plain-language confidence ratings. Its source is in [`web/melaka-2026-seat-forecast.html`](web/melaka-2026-seat-forecast.html).
+**[View the interactive seat map, forecast and results](https://chowkuanlaw.github.io/melaka-election-forecast-2026/)**: the predicted winner in each of the 28 seats, with candidate names, a colour-coded map, plain-language confidence ratings and the actual result. It is a single static page, [`docs/index.html`](docs/index.html), served by GitHub Pages.
 
 ## Result vs forecast (polls held 14 November 2026)
 
@@ -149,7 +149,7 @@ All random seeds are fixed. A full run takes about two minutes and rebuilds ever
 | `data/raw/melaka_2021_results.csv` | [Malay Mail, 21 Nov 2021](https://www.malaymail.com/amp/news/malaysia/2021/11/21/winners-and-losers-in-the-15th-melaka-state-election-a-detailed-account-of/2022468); totals match published party totals |
 | Johor 2026 and Negeri Sembilan 2026 results (in `ml/build_training_data.py`) | [FMT Johor](https://www.freemalaysiatoday.com/category/nation/2026/07/12/all-the-winners-of-the-16th-johor-state-election), [FMT Negeri Sembilan](https://www.freemalaysiatoday.com/category/nation/2026/08/02/all-the-winners-of-the-16th-negeri-sembilan-state-election); majorities checked against [ElectionData.MY](https://electiondata.my) in all 92 seats |
 | 2026 Melaka line-ups (in `simulation/prep_data.py`) | [The Star](https://www.thestar.com.my/news/nation/2026/11/01/bn-ph-one-on-one-in-nine-seats), [Malay Mail](https://www.malaymail.com/amp/news/malaysia/2026/10/31/friends-foes-and-four-awkward-clashes-whos-teaming-up-with-whom-in-the-melaka-polls/241283), [The Edge](https://theedgemalaysia.com/node/824058) |
-| Seat boundaries in `web/melaka-2026-seat-forecast.html` | [OpenDOSM](https://github.com/dosm-malaysia/data-open) (Department of Statistics Malaysia), Open Data Licence; not an official map |
+| Seat boundaries in `docs/index.html` | [OpenDOSM](https://github.com/dosm-malaysia/data-open) (Department of Statistics Malaysia), Open Data Licence; not an official map |
 | `data/raw/melaka_2026_candidates.csv` | [The Star's candidate table](https://www.thestar.com.my/news/nation/2026/10/31/interactive-melakas-28-seats---meet-the-candidates), with 2021 winners matched by name |
 | Reported voter make-up for 12 seats (in `simulation/prep_data.py`) | The Edge, The Vibes, FMT and The Malaysian Insight; listed in the code |
 | Malay support and turnout estimates | [Ong Kian Ming in The Edge](https://theedgemalaysia.com/node/813035) |
